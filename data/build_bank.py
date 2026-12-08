@@ -40,6 +40,24 @@ noun('poet','m','i','कविः|कविम्|कवेः|कवौ','क�
 noun('guru','m','u','गुरुः|गुरुम्|गुरोः|गुरौ','गुरवः|गुरून्|गुरूणाम्|गुरुषु')
 noun('father','m','r','पिता|पितरम्|पितुः|पितरि','पितरः|पितॄन्|पितॄणाम्|पितृषु')
 noun('mother','f','r','माता|मातरम्|मातुः|मातरि','मातरः|मातॄः|मातॄणाम्|मातृषु')
+noun('door','n','a','द्वारम्|द्वारम्|द्वारस्य|द्वारे','द्वाराणि|द्वाराणि|द्वाराणाम्|द्वारेषु')
+noun('room','m','a','प्रकोष्ठः|प्रकोष्ठम्|प्रकोष्ठस्य|प्रकोष्ठे','प्रकोष्ठाः|प्रकोष्ठान्|प्रकोष्ठानाम्|प्रकोष्ठेषु')
+noun('window','n','a','वातायनम्|वातायनम्|वातायनस्य|वातायने','वातायनानि|वातायनानि|वातायनानाम्|वातायनेषु')
+noun('kitchen','f','aa','पाकशाला|पाकशालाम्|पाकशालायाः|पाकशालायाम्','पाकशालाः|पाकशालाः|पाकशालानाम्|पाकशालासु')
+noun('chair','m','a','आसन्दः|आसन्दम्|आसन्दस्य|आसन्दे','आसन्दाः|आसन्दान्|आसन्दानाम्|आसन्देषु')
+noun('bag','m','a','स्यूतः|स्यूतम्|स्यूतस्य|स्यूते','स्यूताः|स्यूतान्|स्यूतानाम्|स्यूतेषु')
+noun('ball','m','a','कन्दुकः|कन्दुकम्|कन्दुकस्य|कन्दुके','कन्दुकाः|कन्दुकान्|कन्दुकानाम्|कन्दुकेषु')
+noun('letter','n','a','पत्रम्|पत्रम्|पत्रस्य|पत्रे','पत्राणि|पत्राणि|पत्राणाम्|पत्रेषु')
+noun('notebook','f','aa','पुस्तिका|पुस्तिकाम्|पुस्तिकायाः|पुस्तिकायाम्','पुस्तिकाः|पुस्तिकाः|पुस्तिकानाम्|पुस्तिकासु')
+noun('clock','f','ii','घटी|घटीम्|घट्याः|घट्याम्','घट्यः|घटीः|घटीनाम्|घटीषु')
+noun('key','f','aa','कुञ्चिका|कुञ्चिकाम्|कुञ्चिकायाः|कुञ्चिकायाम्','कुञ्चिकाः|कुञ्चिकाः|कुञ्चिकानाम्|कुञ्चिकासु')
+noun('dog','m','a','शुनकः|शुनकम्|शुनकस्य|शुनके','शुनकाः|शुनकान्|शुनकानाम्|शुनकेषु')
+noun('cat','m','a','मार्जारः|मार्जारम्|मार्जारस्य|मार्जारे','मार्जाराः|मार्जारान्|मार्जाराणाम्|मार्जारेषु')
+noun('pond','m','a','तडागः|तडागम्|तडागस्य|तडागे','तडागाः|तडागान्|तडागानाम्|तडागेषु')
+noun('shopf','f','aa','शाला|शालाम्|शालायाः|शालायाम्','शालाः|शालाः|शालानाम्|शालासु')
+noun('day','m','a','दिवसः|दिवसम्|दिवसस्य|दिवसे','दिवसाः|दिवसान्|दिवसानाम्|दिवसेषु')
+noun('morning','m','a','प्रातःकालः|प्रातःकालम्|प्रातःकालस्य|प्रातःकाले','प्रातःकालाः|प्रातःकालान्|प्रातःकालानाम्|प्रातःकालेषु')
+noun('festival','m','a','उत्सवः|उत्सवम्|उत्सवस्य|उत्सवे','उत्सवाः|उत्सवान्|उत्सवानाम्|उत्सवेषु')
 # case, noun, number, context, relation, template. The blank is exactly one target.
 raw='''2|book|sg|विद्यालयः|object|अहं @ पठित्वा मित्राय ददामि ।
 2|student|pl|विद्यालयः|object|शिक्षकः @ आह्वयति ।
@@ -145,12 +163,103 @@ raw='''2|book|sg|विद्यालयः|object|अहं @ पठित्�
 2|book|pl|विद्यालयः|nonfinite|छात्राः @ पठितुम् इच्छन्ति ।
 2|school|sg|विद्यालयः|nonfinite|बालकः @ गत्वा पठति ।
 2|flower|pl|उद्यानम्|nonfinite|सा @ आनीय मालां रचयति ।'''
+# New authored extension (append only: existing question IDs must remain stable).
+raw += '\n' + '''2|door|sg|गृहम्|object|माता @ उद्घाटयति ।
+2|window|pl|गृहम्|object|अहं @ स्वच्छानि करोमि ।
+2|chair|pl|विद्यालयः|object|छात्राः @ आनयन्ति ।
+2|bag|sg|विद्यालयः|object|बालकः @ वहति ।
+2|ball|pl|उद्यानम्|object|बालिकाः @ क्षिपन्ति ।
+2|letter|sg|गृहम्|object|अहं @ लिखामि ।
+2|letter|pl|विद्यालयः|object|शिक्षकः @ वितरति ।
+2|notebook|pl|विद्यालयः|object|छात्राः @ उद्घाटयन्ति ।
+2|clock|sg|गृहम्|object|सा @ पश्यति ।
+2|key|pl|गृहम्|object|अहं @ अन्वेषयामि ।
+2|dog|sg|उद्यानम्|object|बालिका @ पश्यति ।
+2|cat|pl|गृहम्|object|वयं @ पालयामः ।
+2|pond|sg|यात्रा|destination|बालकाः @ गच्छन्ति ।
+2|room|sg|गृहम्|destination|सः @ प्रविशति ।
+2|kitchen|sg|गृहम्|destination|अम्बा @ गच्छति ।
+2|chair|sg|विद्यालयः|object|अध्यापकः @ स्थापयति ।
+2|bag|pl|विद्यालयः|object|ते @ स्वीकुर्वन्ति ।
+2|book|sg|गृहम्|object|सा रात्रौ @ पठति ।
+2|story|sg|गृहम्|object|अम्बा @ कथयति ।
+2|plate|sg|गृहम्|object|सः @ प्रक्षालयति ।
+2|tree|sg|उद्यानम्|object|कृषकः @ रक्षति ।
+2|picture|sg|विद्यालयः|object|सा @ रचयति ।
+2|garland|sg|उत्सवः|object|अहं @ क्रीणामि ।
+2|pen|sg|आपणः|object|वयं @ क्रीणीमः ।
+2|notebook|sg|विद्यालयः|object|छात्रः @ आनयति ।
+2|girl|sg|विद्यालयः|object|शिक्षकः @ आह्वयति ।
+2|boy|pl|उद्यानम्|object|वयं @ पश्यामः ।
+2|road|pl|यात्रा|object|चित्रकारः @ चित्रयति ।
+2|river|pl|यात्रा|object|अहं @ पश्यामि ।
+2|festival|sg|उत्सवः|object|वयं @ आचरामः ।
+6|door|sg|गृहम्|relation|@ वर्णः हरितः अस्ति ।
+6|window|pl|गृहम्|relation|@ स्वच्छतां पश्यतु ।
+6|chair|sg|विद्यालयः|relation|@ पादः भग्नः अस्ति ।
+6|bag|pl|आपणः|relation|@ मूल्यं लिखतु ।
+6|ball|sg|उद्यानम्|relation|@ वर्णः रक्तः अस्ति ।
+6|letter|sg|गृहम्|relation|@ लेखकः कः ?
+6|notebook|pl|विद्यालयः|relation|@ आवरणानि नीलानि सन्ति ।
+6|clock|sg|गृहम्|relation|@ सूचिका चलति ।
+6|dog|sg|गृहम्|relation|@ नाम मणिः ।
+6|cat|pl|गृहम्|relation|@ भोजनं सज्जम् अस्ति ।
+6|pond|sg|यात्रा|position|@ समीपे एकः वृक्षः अस्ति ।
+6|room|sg|गृहम्|relation|@ द्वारं पिहितम् अस्ति ।
+6|kitchen|sg|गृहम्|position|@ पुरतः कक्षा अस्ति ।
+6|key|sg|गृहम्|relation|@ वर्णः पीतः अस्ति ।
+6|book|pl|आपणः|relation|@ लेखकानां नामानि लिखतु ।
+6|story|sg|विद्यालयः|relation|@ शीर्षकं किम् ?
+6|plate|sg|गृहम्|relation|@ वर्णः श्वेतः अस्ति ।
+6|tree|sg|उद्यानम्|relation|@ शाखा दीर्घा अस्ति ।
+6|picture|pl|विद्यालयः|relation|@ प्रदर्शनम् अद्य भवति ।
+6|garland|pl|उत्सवः|relation|@ मूल्यं किम् ?
+6|pen|pl|आपणः|relation|@ मूल्यं लिखितम् अस्ति ।
+6|notebook|sg|विद्यालयः|relation|@ प्रथमं पृष्ठं पश्यतु ।
+6|girl|sg|विद्यालयः|relation|@ नाम लता ।
+6|boy|pl|विद्यालयः|relation|@ गणः अत्र अस्ति ।
+6|river|sg|यात्रा|relation|@ तीरं सुन्दरम् अस्ति ।
+6|schoolf|sg|विद्यालयः|position|@ पृष्ठतः क्रीडाङ्गणम् अस्ति ।
+6|festival|sg|उत्सवः|relation|@ आरम्भः प्रातः भवति ।
+6|day|sg|गृहम्|position|@ अन्ते अहं विश्रामं करोमि ।
+6|bottle|sg|गृहम्|relation|@ पिधानं कुत्र अस्ति ?
+6|flower|pl|उद्यानम्|relation|@ गन्धः मनोहरः अस्ति ।
+7|door|sg|गृहम्|location|@ चित्रं लिखितम् अस्ति ।
+7|window|pl|गृहम्|location|@ काचः अस्ति ।
+7|chair|pl|विद्यालयः|location|@ छात्राः उपविशन्ति ।
+7|bag|sg|विद्यालयः|location|@ पुस्तकम् अस्ति ।
+7|bag|pl|विद्यालयः|location|@ पुस्तकानि सन्ति ।
+7|letter|sg|गृहम्|location|@ नाम लिखितम् अस्ति ।
+7|notebook|pl|विद्यालयः|location|@ छात्राः लिखन्ति ।
+7|clock|sg|गृहम्|location|@ अङ्काः सन्ति ।
+7|pond|sg|उद्यानम्|location|@ कमलानि सन्ति ।
+7|room|pl|गृहम्|location|@ वातायनानि सन्ति ।
+7|kitchen|sg|गृहम्|location|@ माता भोजनं पचति ।
+7|chair|sg|गृहम्|location|@ अहम् उपविशामि ।
+7|book|pl|विद्यालयः|location|@ चित्राणि सन्ति ।
+7|plate|pl|गृहम्|location|@ फलानि स्थापयतु ।
+7|tree|sg|उद्यानम्|location|@ वानरः अस्ति ।
+7|gardenf|sg|उद्यानम्|location|@ भ्रमराः भ्रमन्ति ।
+7|notebook|sg|विद्यालयः|location|@ छात्रा लिखति ।
+7|box|sg|गृहम्|location|@ कुञ्चिका अस्ति ।
+7|box|pl|गृहम्|location|@ वस्त्राणि सन्ति ।
+7|room|sg|गृहम्|location|@ दीपः ज्वलति ।
+7|garden|pl|उद्यानम्|location|@ जनाः भ्रमन्ति ।
+7|city|sg|यात्रा|location|@ सङ्ग्रहालयः अस्ति ।
+7|pot|pl|गृहम्|location|@ जलं पूरयतु ।
+7|street|sg|यात्रा|location|@ जनाः चलन्ति ।
+7|school|pl|विद्यालयः|location|@ क्रीडाङ्गणानि सन्ति ।
+7|festival|pl|उत्सवः|time|@ जनाः नूतनानि वस्त्राणि धरन्ति ।
+7|morning|sg|गृहम्|time|@ अहं भ्रमणं करोमि ।
+7|day|pl|गृहम्|time|केषुचित् @ वयं गृहे एव भवामः ।
+7|temple|sg|उत्सवः|location|@ अर्चकः पूजां करोति ।
+7|schoolf|sg|विद्यालयः|location|@ शिक्षकः पाठयति ।'''
 rows=[]
 ix={2:1,6:2,7:3}
 for line in raw.splitlines():
     c,k,num,scene,rel,sentence=line.split('|'); c=int(c); n=N[k]; forms=n[num]; answer=forms[ix[c]]
-    alt=list(dict.fromkeys([x for x in forms + [n['pl' if num=='sg' else 'sg'][ix[c]]] if x!=answer]))
-    assert len(alt)>=3,(line,alt)
+    alt=list(dict.fromkeys([x for x in forms if x!=answer]))
+    assert len(alt)>=2,(line,alt)
     # Stable original IDs. Never reuse these after publication.
     ident=f'v{c}-{k}-{num}-{len(rows)+1:03d}'
     rows.append(dict(id=ident,vibhakti=c,stem_class=n['stem_class'],gender=n['gender'],number=num,lemma_display=forms[0],answer=answer,accepted_answers=[answer],distractors=alt,template=sentence,scene=scene,relation=rel,base_difficulty=2 if n['stem_class'] in ['i','u','r'] or rel=='upapada' else 1,source='original'))
@@ -178,6 +287,25 @@ for r in rows:
         r.update(template='सा श्लोकं @ पुस्तकं स्वीकरोति ।',lemma_display='स्मृ',answer='स्मर्तुम्',accepted_answers=['स्मर्तुम्'],distractors=['स्मृत्वा','स्मरति','स्मरन्ती'],hint='किमर्थं पुस्तकं स्वीकरोति ? स्मरणार्थम् ।')
     if r['id']=='v2-verb-12':
         r.update(template='सः गुरुं @ आश्रमं गच्छति ।',lemma_display='दृश्',answer='द्रष्टुम्',accepted_answers=['द्रष्टुम्'],distractors=['दृष्ट्वा','पश्यति','पश्यन्'],hint='किमर्थम् आश्रमं गच्छति ?')
+# Editorial policy: case choice is contextual, not mechanically unique. Keep ambiguous noun items in guided case rounds only.
+# Nominal forms are pre-sandhi. For mixed rounds select only context-screened items.
+for r in rows:
+    r['review_status']='editorial_draft'
+    r['mixed_ok']=False if r['stem_class']=='verb' else (r['relation'] in ('object','destination','double','nonfinite','position','upapada') or (r['vibhakti']==7 and r['relation']=='location' and r['lemma_display'] in ['कक्षाः','पाठशालाः','मार्गाः','वीथ्यः','वीथी','उद्यानम्','वाटिकाः','नद्यः','नदी','ग्रामाः','आसन्दाः','आसन्दः','पाकशाला','पाठशाला','वाटिका','उद्यानानि']))
+    if r['vibhakti']==6 and r['relation']=='relation':
+        # These possessive frames have explicit possessive context; leave other genitives for guided rounds.
+        r['mixed_ok']=r['id'] in {'v6-book-sg-039','v6-pen-sg-041','v6-bottle-pl-047','v6-cloth-sg-048','v6-garland-sg-050','v6-flower-sg-052','v6-sister-sg-059','v6-father-sg-065','v6-mother-sg-066'} or ('नाम' in r['template'] or 'मूल्यं' in r['template'] or 'वर्णः' in r['template'] or 'लेखकः' in r['template'] or 'शीर्षकं' in r['template'])
+    # The following object/destination frames may also permit a locative reading or a second plausible interpretation.
+    if r['id'] in {'v2-pen-pl-009','v2-book-sg-001','v2-school-sg-007','v2-market-sg-011','v2-gardenf-sg-018','v2-river-sg-020','v2-village-pl-022','v2-garden-sg-025','v2-house-sg-029','v2-school-sg-103','v2-picture-sg-101'}: r['mixed_ok']=False
+    if r['relation']=='destination': r['mixed_ok']=False
+    if r['relation']=='position' and ' अन्ते ' in r['template']: r['mixed_ok']=False
+    if r['vibhakti']==6 and r['relation']=='relation' and ('नाम' in r['template'] or 'मूल्यं' in r['template'] or 'वर्णः' in r['template']):
+        r['mixed_ok']=False  # Other cases can sometimes describe a location rather than possession.
+    if r['vibhakti']==7 and r['relation']=='time': r['mixed_ok']=False
+    if r['stem_class']!='verb':
+        # Repair and multiple choice must not offer the opposite number as a grammatical alternative.
+        assert r['answer'] not in r['distractors'] and len(set(r['distractors']))==len(r['distractors'])
+    r['prompt_convention']='standalone_before_sandhi'
 Path(__file__).with_name('questions.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf8')
 Path(__file__).with_name('questions.js').write_text('window.QUESTION_BANK = '+json.dumps(rows,ensure_ascii=False,indent=2)+';\n',encoding='utf8')
 print(len(rows))

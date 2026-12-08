@@ -1,0 +1,38 @@
+# Editorial quality control — review build 0.3
+
+This is a local review build, not a teacher-approved release. The public site should not be updated until the new material is reviewed. The classroom workbook informs topics and level; the new sentence templates are authored for this site. Do not publish workbook scans or full transcriptions.
+
+## Content inventory
+- 74 द्वितीया, 60 षष्ठी, 60 सप्तमी sentence items; 12 क्त्वा/ल्यप्/तुमुन् items (206 total; 90 added).
+- 40 nominal bases, 14 verbal roots, 12 indeclinables, 6 foundation quiz modes (including mixed).
+- Introductory seven common vowel classes plus special ओ/औ patterns (गो/नौ); rare classes and consonant endings deferred. Dual appears only in explanation, not drills.
+- Beginner filter: अ, आ, ई. सप्तमी practice limited to physical location and time. Mixed pool is intentionally smaller (91 items) due to conservative contextual screening. A case-specific prompt states the required case; mixed rounds should not force a single interpretation when more than one is natural. All nominal distractors now preserve the given number.
+
+## Review checklist (for each record)
+1. Check the source and originality. Do not copy the textbook question bank into the public site.
+2. Check nominal base, gender, number and stem class; verify the correct inflected form, including णत्व, षत्व and vowel length. Check verbs for person, number, root and construction.
+3. Read the entire completed sentence for natural idiom, agreement, correct case government and a plausible situation. Use simple classroom vocabulary. Prefer one concept at a time.
+4. Check all alternatives, not just the key. If another answer is natural in context, accept it, constrain the prompt to a specific case/meaning, or omit the item from mixed/error-correction modes. Do not require an artificial interpretation.
+5. Check teaching level, explanation, and transliteration/sandhi convention. The site expects standalone forms before external sandhi. Keep unlearned grammatical concepts out of early target questions.
+6. Record corrections in the source generator, regenerate, and approve the *exact revision* only after review. Keep original IDs for editorial corrections; assign a new ID for a substantially new question.
+
+## Workflow
+From repository directory, with Python 3:
+```
+python data/build_bank.py
+python data/build_basics.py
+python data/qc.py
+```
+Review `data/teacher_review.tsv` and `data/basics_review.tsv` in a spreadsheet. Copy your edited review sheets elsewhere before rerunning the generator, which regenerates those sheets. The optional release gate uses a separate `data/teacher_decisions.tsv` with columns `id`, `revision_hash`, `decision`; use the exported hash, `approved` as decision, and IDs `noun:<base>` or `verb:<root>` for foundational vocabulary. A changed record invalidates its approval. Run `python data/qc.py --release` before pushing. The gate is manual (not a GitHub Actions requirement); it does not certify lesson prose, drawings, or slot combinations. Review those separately.
+
+## What was actually tested
+- Structural assertions: unique IDs and prompt keys, exactly one blank, answer/distractor disjointness, same-number distractors, consistency with the authored paradigms, NFC, JSON/JS parity, locative scope, base labels and final-vowel labels. These checks are not proof of grammatical correctness.
+- Browser smoke tests in Chromium with assets inlined: home page and foundation link, six foundation modes completing ten reveal-based questions each, mobile width at 390 px, main exercise reveal and next. File URL navigation is blocked in the test environment; deployed site and all possible combinations not tested. Existing slot module unchanged and not reaudited.
+- Sanskrit authoring and editorial screening carried out; independent morphology tool validation and teacher review remain pending. All records marked editorial_draft.
+
+## Future independent references
+- Pāṇini 1.4.14, 4.1.2, 3.4.78: underlying सुप्/तिङ् categories, not merely visible endings. https://learnsanskrit.org/vyakarana/subanta-1/sup/
+- Vidyut morphology generator: https://vidyut.readthedocs.io/en/latest/prakriya.html — useful for independently checking forms and derivations. Not run in this build.
+- Sanskrit Heritage morphology/dictionary: https://sanskrit.uohyd.ac.in/SKT/manual.html — useful for independent checking, not a guarantee of sentence meaning. Not run against individual records in this build.
+
+For scaling, maintain a curated lexicon, select compatible subject–object–verb groups, and generate candidate sentences in small batches. Check each resulting sentence or use an explicitly approved constrained template; do not auto-publish arbitrary combinations. Track provenance and teacher approval separately from student history.

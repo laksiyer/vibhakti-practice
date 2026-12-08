@@ -1,0 +1,55 @@
+kind	base_or_root	revision_hash	gender	vowel	forms	meaning	review_status	teacher_decision	teacher_notes
+noun	राम	acd1dc6d251283640c4b4070d77f6e7264613d1a64c84f74c90d788571e4ad9d	m	अ	रामः | रामम् | रामस्य | रामे	Rama	editorial_draft		
+noun	बालक	cac8a10bb074489bf87c0dff959f3a3ebb1b3a93a66a864442a374084cc2197f	m	अ	बालकः | बालकम् | बालकस्य | बालकेषु	boy	editorial_draft		
+noun	वृक्ष	ce590234b847d61128c1d7981753b4afd11f4bb7a60a0d9d0aaca16f3bb57105	m	अ	वृक्षः | वृक्षान् | वृक्षस्य | वृक्षेषु	tree	editorial_draft		
+noun	विद्यालय	e75b77de51a7222870a887c46b2e65eeff0f588886e3f431dcf57911614e2554	m	अ	विद्यालयः | विद्यालयम् | विद्यालयस्य | विद्यालये	school	editorial_draft		
+noun	मार्ग	e20a3ee7eddff148a1678e5b4451c0b797437b5cf7907d8cf37cb2a3947b587b	m	अ	मार्गः | मार्गम् | मार्गाणाम् | मार्गेषु	road	editorial_draft		
+noun	फल	19a02179b5502852dfaf40a5ed98ddf946128ba563a7d83d3a995f43e5004ce8	n	अ	फलम् | फलानि | फलस्य | फलेषु	fruit	editorial_draft		
+noun	पुस्तक	cbc96bcdae16db9259fa213cbcb98e87d29206a45821a8eaece2bb7f14309386	n	अ	पुस्तकम् | पुस्तकानि | पुस्तकस्य | पुस्तके	book	editorial_draft		
+noun	गृह	0fd702b72c98360c1bdb376f6b6b150eaf94b369c19666c09fc4e133cf8de51c	n	अ	गृहम् | गृहाणि | गृहस्य | गृहेषु	house	editorial_draft		
+noun	चित्र	abdd5cba70c6e82e90a017aeba29f0aeda50940b8dfb87751fd02ef54f756d87	n	अ	चित्रम् | चित्राणि | चित्रस्य | चित्रे	picture	editorial_draft		
+noun	पुष्प	d7e423f0cf8c42671fae471c3b33da18741c2d731bbfbd06533a50d9d592470e	n	अ	पुष्पम् | पुष्पाणि | पुष्पस्य | पुष्पेषु	flower	editorial_draft		
+noun	बालिका	b1368e94c10fa7ba77b403aeb34d2fdf13d2d0478b08d684ee5d5411fda177d8	f	आ	बालिका | बालिकाम् | बालिकायाः | बालिकासु	girl	editorial_draft		
+noun	लता	b870d4ca23aa1741a49793cd200f2cc73e1f0add0c0e4dda1b545e466cf68e15	f	आ	लता | लताम् | लतायाः | लतासु	creeper	editorial_draft		
+noun	कथा	6d935b53e2a5f5f461e10c64457b527332a5daa5cc008fad9cd8949f3481a776	f	आ	कथा | कथाम् | कथानाम् | कथासु	story	editorial_draft		
+noun	माला	f5f574219e4e6f9a2bc0eb9772b3312d08f2baa7cbf941f9ffd95fa7cf218d1e	f	आ	माला | मालाम् | मालायाः | मालासु	garland	editorial_draft		
+noun	वाटिका	3f47c9f353204ec6ae972ec441b494a8054f207ef66bca285eddc46140bf538f	f	आ	वाटिका | वाटिकाम् | वाटिकायाः | वाटिकासु	garden	editorial_draft		
+noun	सभा	34b50a2bb258206d7ca448c78dbbb09c18eeeb764b5757d21a226acdd0bc4c8e	f	आ	सभा | सभाम् | सभायाः | सभासु	assembly	editorial_draft		
+noun	लेखनी	feab2f5f47e58a0497e9bf0756d82126fed3324b1c56f7c48694a24c125a031e	f	ई	लेखनी | लेखनीम् | लेखन्याः | लेखनीषु	pen	editorial_draft		
+noun	नदी	ce9bacd48ad7f1d71d72ead7a03be2ec0ae65e139f255c7c9ee9b3c04a3cc0b1	f	ई	नदी | नदीम् | नद्याः | नदीषु	river	editorial_draft		
+noun	भगिनी	eaca736031dc2e6ed63273aad2b6fcba9a63901393af3403bb633518348ee000	f	ई	भगिनी | भगिनीम् | भगिन्याः | भगिनीषु	sister	editorial_draft		
+noun	देवी	3d813abf8ea0c5579f9874a761a5ce8a790c1ca0f58a6e9a887fca7705afb162	f	ई	देवी | देवीम् | देव्याः | देवीषु	goddess	editorial_draft		
+noun	घटी	3024a1c95eb30c7e0bcc44959502a9c4f44f53e239a9f3afdb5d1c4584b687af	f	ई	घटी | घटीम् | घट्याः | घटीषु	clock	editorial_draft		
+noun	लक्ष्मी	74bc694e6015cdebc632b9dc2a1b6b463bbf3044c881c3b61d469f981308db70	f	ई	लक्ष्मीम् | लक्ष्म्याः | लक्ष्म्याम्	Lakshmi	editorial_draft		
+noun	हरि	3ddc08669bb8bea11a735bb63b6108f1de9a64c8c9202ce05e05c5171451786a	m	इ	हरिः | हरिम् | हरेः | हरौ	Hari	editorial_draft		
+noun	कवि	38b7e947694cea847698611828004d5896dbd3a0ad3a6354fb0e26f691618927	m	इ	कविः | कविम् | कवेः | कविषु	poet	editorial_draft		
+noun	मुनि	17fa984e0115f82ecd60264ec2464adcc90073e3e0ee6e18de7d229e6e8372f0	m	इ	मुनिः | मुनिम् | मुनेः | मुनिषु	sage	editorial_draft		
+noun	अग्नि	ffd6c7ae8e9098a8cded0202d1f9241b440ea752c38dee3eedd5fc8b546fb3a7	m	इ	अग्निः | अग्निम् | अग्नेः | अग्नौ	fire	editorial_draft		
+noun	मति	d5d9368783683676e45ce764a0a3e0aee8b5f1ba2513d68c2567fae34e78c607	f	इ	मतिः | मतिम् | मतीनाम् | मतिषु	thought	editorial_draft		
+noun	वारि	890d050d7cadaffd2026750d2138d0aa518813e4d72d815c19f82e69854f3ae7	n	इ	वारि | वारिणः | वारिणि	water	editorial_draft		
+noun	गुरु	68f42f639506c40c97210ee3b096868dcef68786a71e4f419ab1de0ba217edb2	m	उ	गुरुः | गुरुम् | गुरोः | गुरुषु	teacher	editorial_draft		
+noun	शिशु	ea0de200577eadb562e57bbe3c2b95a4995231b220a09b1aa124f83e4ad67f7e	m	उ	शिशुः | शिशुम् | शिशोः | शिशुषु	child	editorial_draft		
+noun	विष्णु	fcca9ca268251a7ddbac5b132f4aa9e8c1ab84de89f52a88f56f6ac74b3c9d6a	m	उ	विष्णुः | विष्णुम् | विष्णोः | विष्णौ	Vishnu	editorial_draft		
+noun	धेनु	5e73d17ac85a76ee70b40791d5ef2378e4d4b01287c6e60a9bbd727ce6cb45c4	f	उ	धेनुः | धेनुम् | धेनूनाम् | धेनुषु	cow	editorial_draft		
+noun	मधु	2304c706247f871520def1a9df12e6eaa634d586c6c13534917bb5d01e5b664e	n	उ	मधु | मधुनः | मधुनि	honey	editorial_draft		
+noun	वधू	e846b08282936d3db00d7688a6a35e5390e835a2ed3316dec2ae519f0213ef98	f	ऊ	वधूः | वधूम् | वध्वाः | वधूषु	bride	editorial_draft		
+noun	पितृ	d53a09c8ebd50e4daa69bd3bc635cd279b55861a880eaba348ee8b17bf0d318f	m	ऋ	पिता | पितरम् | पितुः | पितरि	father	editorial_draft		
+noun	मातृ	662898816201b9fa5d4604b55e30b164827ab6ddfbba1fd521ecbae07127cc21	f	ऋ	माता | मातरम् | मातुः | मातरि	mother	editorial_draft		
+noun	भ्रातृ	342c14ee30ec7af9ca7bee22b88983abd7fd4cee1640ed93a3a283b4bd21d0b3	m	ऋ	भ्राता | भ्रातरम् | भ्रातुः | भ्रातरि	brother	editorial_draft		
+noun	कर्तृ	61716c458360927bedb1c043c7e8917421223105d3343d2d28f1bbe333616738	m	ऋ	कर्ता | कर्तारम् | कर्तुः | कर्तरि	doer	editorial_draft		
+noun	गो	2a6f577add259bddf250591408a4ff59edaa3ada0fe223c552120aea0f055860	f	ओ	गौः | गाम् | गोः | गोषु	cow	editorial_draft		
+noun	नौ	dd7e3277cb604d5c6340e5ea9c363a44a00a37412f2a88792124234a903b6982	f	औ	नौः | नावम् | नावः | नौषु	boat	editorial_draft		
+verb	पठ्	c9a682d0d252c4d5cf52debe198f15e47843d35d2d36eaabd8e5e83374ff9942			पठति | पठन्ति | पठामि	read	editorial_draft		
+verb	लिख्	95ca639701bb123175a89c1d2e368597c3eaaab1a209f365bd0ddbe609d6ef68			लिखति | लिखन्ति | लिखामि	write	editorial_draft		
+verb	खाद्	f2445150d1eec2e69dbf1b5e563f1ed3f03e48bd544ce6b02e79a4c6dc001df5			खादति | खादन्ति | खादामि	eat	editorial_draft		
+verb	गम्	c8dd705793b4c24f9291becc8c2d668f17babc930b3e198eab14a538d80136c4			गच्छति | गच्छन्ति | गच्छामि	go	editorial_draft		
+verb	दृश्	aee0f2de840a7c275aecc703d86f523374e2564301eb941743befcb1b6018549			पश्यति | पश्यन्ति | पश्यामि	see	editorial_draft		
+verb	वद्	0f78543595f0e9bcf181d1947db878872aaac07ef7fce6cee520b4b543ba7540			वदति | वदन्ति | वदामि	speak	editorial_draft		
+verb	कृ	083fd93b29da6f1ef231518c38e0614450ded4d3f9e7910207361c94743e143d			करोति | कुर्वन्ति | करोमि	do	editorial_draft		
+verb	भू	172e908076da7e208035d7f20a826d75a746a9d0efa2c14bce3d5cf422f10835			भवति | भवन्ति | भवामि	become	editorial_draft		
+verb	हस्	921cda79a04c30018b7b2a54c04b023c7c0d23b9366972033d9b50e298b242f5			हसति | हसन्ति | हसामि	laugh	editorial_draft		
+verb	क्रीड्	6bc9b32b5e06412ae6f44dfbda31cbbedf4c061c573cd1a835016ab359b68fcc			क्रीडति | क्रीडन्ति | क्रीडामि	play	editorial_draft		
+verb	धा	3ffcec926019cc5a0a06c72f2e30dc76f9bb0367f472b4cf48b8c8f5ca5a41e3			दधाति | दधति | दधामि	put	editorial_draft		
+verb	पा	36661064b701192239fb769a880fae7c282058b8ee3d25cc123ba3354baafc59			पिबति | पिबन्ति | पिबामि	drink	editorial_draft		
+verb	दा	14e2b4bf93db044944df06fa92c915982cf516f8382da56249c76cb8abea3783			ददाति | ददति | ददामि	give	editorial_draft		
+verb	स्था	2622fafa6015fe8700c86e1958b706645771bba4ac003444cf87b06487a998a5			तिष्ठति | तिष्ठन्ति | तिष्ठामि	stand	editorial_draft		

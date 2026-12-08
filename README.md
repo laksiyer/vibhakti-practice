@@ -1,6 +1,6 @@
 # विभक्ति-अभ्यासः
 
-Version 0.2 — an original Sanskrit sentence practice site for classroom use.
+Version 0.3 — an original Sanskrit sentence practice site for classroom use.
 
 ## Open locally
 
@@ -16,7 +16,7 @@ Unzip the folder and open `index.html` in Chrome or Edge. Keep `style.css`, `pra
 
 ## Content and modes
 
-- 44 accusative case items, 30 genitive case items, 30 locative case items, and 12 verbal-form items (क्त्वा, ल्यप्, तुमुन्).
+- 74 accusative case items, 60 genitive case items, 60 locative case items, and 12 verbal-form items (क्त्वा, ल्यप्, तुमुन्).
 - The questions are newly authored from a curriculum informed by the user's textbook exercises, not a reproduction of the pages or the earlier master TSV files. Some short, conventional sentences and expressions naturally resemble familiar teaching examples. No source PDF, page images, or original textbook question bank is shipped.
 - Beginner word endings: अ, आ, ई. The all-endings setting adds selected इ, उ, ऋ forms in द्वितीया and षष्ठी. सप्तमी currently focuses on स्थानाधारः with only अ, आ, ई targets, as requested for the current level.
 - Multiple choice, typed recall, case detection (mixed only), and correction. Mixed rounds balance cases where the filtered pool permits it. Situation, gender and number filters are available for nominal questions.
@@ -40,4 +40,12 @@ For चतुर्थी, पञ्चमी and सम्बोधनम्, e
 
 ## Review status
 
-Prototype only. The introduction follows the classroom points supplied earlier (objects of finite and non-finite verbs, motion, governing words, two-object verbs, relationships, location and time). The latest image in the chat was not available as an inspectable source of additional notes. The original Sanskrit examples and options deserve a teacher's review before distribution. Browser interaction checks (using an inline copy of the page in Chromium) covered setup, hints/reveal, retry, typed correct/incorrect, repair, verb mode, progress view, and mobile overflow. Direct file navigation was blocked in the test environment; real GitHub Pages deployment and persistence across browser restarts have not yet been tested. No GitHub repository was created or published by the assistant.
+Prototype only. The introduction follows the classroom points supplied earlier (objects of finite and non-finite verbs, motion, governing words, two-object verbs, relationships, location and time). Version 0.3 uses the classroom slides on पदभेदः, प्रकृतिः, प्रत्ययः, अन्त्यवर्णः and the intended meaning of विद्यालय forms. The original Sanskrit examples and options deserve a teacher's review before distribution. Browser interaction checks (using an inline copy of the page in Chromium) covered setup, hints/reveal, retry, typed correct/incorrect, repair, verb mode, progress view, and mobile overflow. Direct file navigation was blocked in the test environment; real GitHub Pages deployment and persistence across browser restarts have not yet been tested. No GitHub repository was created or published by the assistant.
+
+## Version 0.3 — local editorial review build
+
+Adds `basics.html` (मूलपाठाः), visual diagrams and six foundation modes, plus 90 new original sentence items. Existing पदचक्रम् is unchanged. This is a review candidate; do not publish until the Sanskrit content is approved. See `QC.md` for the review workflow, tests, limitations, and optional release gate. For local testing, open `index.html` or `basics.html` in a browser. The generated JS files avoid needing a server. The new bank and review exports are in `data/`.
+
+## Version 0.3 foundations
+
+`basics.html`, `basics.css`, `basics.js` and `data/build_basics.py` (with generated `basics.json` and `basics.js`) add 40 nominal bases and 14 verbal roots. The introductory quiz is generated from these curated entries. All 116 earlier question IDs and their answer/template pairs are retained; 90 original case items are added. Mixed rounds use a conservative subset of contexts. No book scans or verbatim question bank are published. Sanskrit is an editorial draft; review before classroom distribution. The slot module is unchanged.
