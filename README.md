@@ -1,0 +1,43 @@
+# विभक्ति-अभ्यासः
+
+Version 0.2 — an original Sanskrit sentence practice site for classroom use.
+
+## Open locally
+
+Unzip the folder and open `index.html` in Chrome or Edge. Keep `style.css`, `practice.js` and `data/` beside it. No build tools, accounts, server, or network requests are required. A separately downloadable single-file preview contains the same code and data.
+
+## Publish using GitHub Desktop
+
+1. Make a **public** repository named `vibhakti-practice` in GitHub Desktop (File > New repository). Choose the local parent directory, for example `F:\github`.
+2. Copy the contents of this extracted folder into that repository, so that `index.html` is at its root, not in a nested `vibhakti-practice` folder.
+3. In GitHub Desktop, commit the files to `main`, then publish the repository. Ensure the repository is public if using free GitHub Pages.
+4. On GitHub.com, open the repository > Settings > Pages. Set Source to **Deploy from a branch**, then choose `main` and `/ (root)`, and save.
+5. Use the URL displayed by GitHub Pages. For account `laksiyer` and repository `vibhakti-practice`, the expected URL is `https://laksiyer.github.io/vibhakti-practice/` once published.
+
+## Content and modes
+
+- 44 accusative case items, 30 genitive case items, 30 locative case items, and 12 verbal-form items (क्त्वा, ल्यप्, तुमुन्).
+- The questions are newly authored from a curriculum informed by the user's textbook exercises, not a reproduction of the pages or the earlier master TSV files. Some short, conventional sentences and expressions naturally resemble familiar teaching examples. No source PDF, page images, or original textbook question bank is shipped.
+- Beginner word endings: अ, आ, ई. The all-endings setting adds selected इ, उ, ऋ forms in द्वितीया and षष्ठी. सप्तमी currently focuses on स्थानाधारः with only अ, आ, ई targets, as requested for the current level.
+- Multiple choice, typed recall, case detection (mixed only), and correction. Mixed rounds balance cases where the filtered pool permits it. Situation, gender and number filters are available for nominal questions.
+- Type a standalone Devanagari form, before external sandhi. Unicode NFC, surrounding whitespace and final danda are normalized; genuine vowel-length and spelling errors are not ignored. Typed practice needs the learner's own Sanskrit keyboard/IME.
+- First-try accuracy without hints is distinct from eventual correctness. Revisit questions missed, revealed, or answered with hints. Local progress prioritizes questions not yet consistently answered correctly. This is a simple per-question heuristic, not validated mastery assessment; results across modes are combined.
+- No login, analytics, or external data transfer. Browser storage is best-effort and device-specific; clearing site data erases history. File-URL storage support can vary by browser; GitHub Pages is recommended for normal use.
+
+## Files
+
+- `index.html`: page shell and module selector
+- `lessons.js`: Sanskrit-first introductory lessons, collapsible English explanations, contrast examples, and a three-question warm-up.
+- `style.css`: responsive layout
+- `practice.js`: practice engine, filters and scoring
+- `data/build_bank.py`: editable paradigms and original sentence templates (requires Python 3 only if regenerating)
+- `data/questions.json`: readable generated question bank
+- `data/questions.js`: generated bank loaded by the browser; this avoids `fetch()` restrictions when opening locally
+
+To edit the bank, edit `data/build_bank.py` and run `python data/build_bank.py` from the repository directory. Keep question IDs stable after students begin practicing. The generator currently derives IDs from the source order, so append new nominal items at the end of `raw` rather than reordering or inserting before existing items. For a production revision, use explicit stable IDs independent of source order.
+
+For चतुर्थी, पञ्चमी and सम्बोधनम्, expand the paradigms, add new original templates, and extend case labels, module cards, and mixed-group logic in `practice.js`. Do not simply add other valid cases as distractors when a construction permits more than one case (e.g., विना); revise accepted-answer logic or select unambiguous contexts. Keep source transcriptions and teaching question banks distinct. A future version can support teacher-authored sets and per-mode skill tracking.
+
+## Review status
+
+Prototype only. The introduction follows the classroom points supplied earlier (objects of finite and non-finite verbs, motion, governing words, two-object verbs, relationships, location and time). The latest image in the chat was not available as an inspectable source of additional notes. The original Sanskrit examples and options deserve a teacher's review before distribution. Browser interaction checks (using an inline copy of the page in Chromium) covered setup, hints/reveal, retry, typed correct/incorrect, repair, verb mode, progress view, and mobile overflow. Direct file navigation was blocked in the test environment; real GitHub Pages deployment and persistence across browser restarts have not yet been tested. No GitHub repository was created or published by the assistant.
