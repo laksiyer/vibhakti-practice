@@ -36,3 +36,11 @@ Review `data/teacher_review.tsv` and `data/basics_review.tsv` in a spreadsheet. 
 - Sanskrit Heritage morphology/dictionary: https://sanskrit.uohyd.ac.in/SKT/manual.html — useful for independent checking, not a guarantee of sentence meaning. Not run against individual records in this build.
 
 For scaling, maintain a curated lexicon, select compatible subject–object–verb groups, and generate candidate sentences in small batches. Check each resulting sentence or use an explicitly approved constrained template; do not auto-publish arbitrary combinations. Track provenance and teacher approval separately from student history.
+
+## Version 0.4 redesign checks
+
+- The main bank and foundation JSON files are unchanged from v0.3. All 206 sentence/verb IDs preserved. A slot-machine spelling correction: पत्रिकाणाम् → पत्रिकानाम्.
+- Structural bank QC passed; JavaScript syntax checks passed.
+- Chromium smoke tests on isolated HTML with the original local styles and scripts inlined passed: home, lesson warm-up, ten-item round, hints, reveal, retry, mixed identification, typing, repair, progress display, foundation quiz, slot choice/typing/oral, and 390px-wide layouts with no horizontal page overflow or JS errors.
+- Direct file-URL and local HTTP navigation were blocked in the test environment; actual relative-resource loading, browser storage across reloads, cross-page links and live GitHub deployment were not tested. User should test the extracted files in their browser.
+- Teacher approval and independent linguistic validation of the full question bank remain pending. Sanskrit instruction simplification is an editorial pass, not a guarantee of official Level 1 certification.

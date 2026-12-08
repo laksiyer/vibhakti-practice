@@ -1,6 +1,12 @@
 # विभक्ति-अभ्यासः
 
-Version 0.3 — an original Sanskrit sentence practice site for classroom use.
+Version 0.4 — an original Sanskrit sentence practice site for classroom use.
+
+## Version 0.4 — paper and ink
+
+This update is based on the v0.3 release, not a live checkout of the owner's repository. It preserves the 206-question bank and foundation vocabulary, existing IDs and scoring. It adds a shared `paper.css` theme and simplifies learner-facing instructions. `AGENTS.md` provides coding-agent instructions; `EDITORIAL_GUIDE.md` defines the Sanskrit, teaching and design rules. One spelling correction in the slot bank: पत्रिकाणाम् → पत्रिकानाम्.
+
+For an existing repository, review local changes or back up edited files before copying this full release into its root. Do not delete `.git`. Commit and push only after checking the local site. No raw workbook scans or master transcriptions are included.
 
 ## Open locally
 
