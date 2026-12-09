@@ -1,0 +1,41 @@
+id	vibhakti	stem_class	gender	number	lemma_display	dictionary_lemma	answer	accepted_answers	distractors	template	scene	relation	base_difficulty	source	review_status	mixed_ok	prompt_convention
+v8-address-001	8	a	m	sg	बालकः	बालक	बालक	बालक	बालकः | बालकम् | बालकस्य	@! जलं पिबतु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-002	8	aa	f	sg	बालिका	बालिका	बालिके	बालिके	बालिका | बालिकाम् | बालिकायाः	@! चित्रं पश्यतु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-003	8	a	m	pl	छात्राः	छात्र	छात्राः	छात्राः	छात्रान् | छात्राणाम् | छात्रेषु	@! पाठं पठन्तु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-004	8	aa	f	sg	रमा	रमा	रमे	रमे	रमा | रमाम् | रमायाम्	@! अत्र उपविशतु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-005	8	ii	f	sg	भगिनी	भगिनी	भगिनि	भगिनि	भगिनी | भगिनीम् | भगिन्याः	@! एतत् चित्रं पश्यतु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-006	8	a	n	pl	मित्राणि	मित्र	मित्राणि	मित्राणि	मित्राणाम् | मित्रेषु | मित्रैः	@! आगच्छन्तु, क्रीडामः ।	उद्यानम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-007	8	a	m	sg	शिक्षकः	शिक्षक	शिक्षक	शिक्षक	शिक्षकः | शिक्षकम् | शिक्षके	@! कथां वदतु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-008	8	aa	f	sg	अध्यापिका	अध्यापिका	अध्यापिके	अध्यापिके	अध्यापिका | अध्यापिकाम् | अध्यापिकायाः	@! मम प्रश्नं शृणोतु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-009	8	aa	f	pl	बालिकाः	बालिका	बालिकाः	बालिकाः	बालिकानाम् | बालिकासु | बालिकाभिः	@! पुस्तकानि स्थापयन्तु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-010	8	a	m	sg	रामः	राम	राम	राम	रामः | रामम् | रामस्य	@! फलानि आनयतु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-011	8	aa	f	sg	सीता	सीता	सीते	सीते	सीता | सीताम् | सीतायाम्	@! एतत् फलं स्वीकरोतु ।	आपणः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-012	8	a	m	pl	शिक्षकाः	शिक्षक	शिक्षकाः	शिक्षकाः	शिक्षकान् | शिक्षकाणाम् | शिक्षकेषु	@! अत्र उपविशन्तु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-013	8	aa	f	sg	महोदया	महोदया	महोदये	महोदये	महोदया | महोदयाम् | महोदयायाः	@! किं क्रीणाति ?	आपणः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-014	8	a	n	sg	मित्रम्	मित्र	मित्र	मित्र	मित्रम् | मित्रस्य | मित्रे	@! मम पुस्तकम् अस्ति वा ?	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-015	8	ii	f	pl	भगिन्यः	भगिनी	भगिन्यः	भगिन्यः	भगिनीः | भगिनीनाम् | भगिनीषु	@! गीतं शृण्वन्तु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-016	8	a	m	pl	बालकाः	बालक	बालकाः	बालकाः	बालकान् | बालकानाम् | बालकेषु	@! मन्दं धावन्तु ।	उद्यानम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-017	8	a	m	sg	अध्यापकः	अध्यापक	अध्यापक	अध्यापक	अध्यापकः | अध्यापकम् | अध्यापकस्य	@! कृपया पुनः वदतु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-018	8	aa	f	pl	महिलाः	महिला	महिलाः	महिलाः	महिलानाम् | महिलासु | महिलाभिः	@! पुष्पाणि आनयन्तु ।	उत्सवः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-019	8	aa	f	sg	गीता	गीता	गीते	गीते	गीता | गीताम् | गीतायाः	@! पत्रं लिखतु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-020	8	a	m	sg	छात्रः	छात्र	छात्र	छात्र	छात्रः | छात्रम् | छात्रस्य	@! प्रश्नं पृच्छतु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-021	8	ii	f	sg	देवी	देवी	देवि	देवि	देवी | देवीम् | देव्याः	हे @! मां रक्षतु ।	मन्दिरम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-022	8	a	m	sg	महोदयः	महोदय	महोदय	महोदय	महोदयः | महोदयम् | महोदयस्य	@! विद्यालयः कुत्र अस्ति ?	यात्रा	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-023	8	a	m	pl	आचार्याः	आचार्य	आचार्याः	आचार्याः	आचार्यान् | आचार्याणाम् | आचार्येषु	@! अस्माकं प्रश्नं शृण्वन्तु ।	विद्यालयः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-024	8	a	m	sg	पुत्रः	पुत्र	पुत्र	पुत्र	पुत्रः | पुत्रम् | पुत्रस्य	@! भोजनं खादतु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-025	8	ii	f	sg	पुत्री	पुत्री	पुत्रि	पुत्रि	पुत्री | पुत्रीम् | पुत्र्याः	@! शीघ्रम् आगच्छतु ।	गृहम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-026	8	aa	f	sg	लता	लता	लते	लते	लता | लताम् | लतायाः	@! पुष्पं पश्यतु ।	उद्यानम्	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-027	8	a	m	pl	जनाः	जन	जनाः	जनाः	जनान् | जनानाम् | जनेषु	@! अत्र तिष्ठन्तु ।	उत्सवः	address	1	original	editorial_draft	True	standalone_before_sandhi
+v8-address-028	8	ii	f	sg	सखी	सखी	सखि	सखि	सखी | सख्याः | सख्याम्	@! अद्य कुत्र गच्छति ?	उद्यानम्	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-029	8	u	m	sg	गुरुः	गुरु	गुरो	गुरो	गुरुः | गुरुम् | गुरोः	हे @! श्लोकं पाठयतु ।	विद्यालयः	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-030	8	u	m	pl	गुरवः	गुरु	गुरवः	गुरवः	गुरून् | गुरूणाम् | गुरुषु	@! अस्माकं पाठं शृण्वन्तु ।	विद्यालयः	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-031	8	r	m	sg	पिता	पितृ	पितः	पितः	पिता | पितरम् | पितुः	@! अहम् अपि आगच्छामि ।	गृहम्	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-032	8	r	f	sg	माता	मातृ	मातः	मातः	माता | मातरम् | मातुः	@! अहं पात्राणि प्रक्षालयामि ।	गृहम्	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-033	8	i	m	sg	कविः	कवि	कवे	कवे	कविः | कविम् | कवेः	@! श्लोकं वदतु ।	उत्सवः	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-034	8	i	m	pl	कवयः	कवि	कवयः	कवयः	कवीन् | कवीनाम् | कविषु	@! अत्र आगच्छन्तु ।	उत्सवः	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-035	8	in	m	sg	स्वामी	स्वामिन्	स्वामिन्	स्वामिन्	स्वामी | स्वामिनम् | स्वामिनः	@! उपदिशतु कृपया ।	मन्दिरम्	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-036	8	at	m	sg	श्रीमान्	श्रीमत्	श्रीमन्	श्रीमन्	श्रीमान् | श्रीमन्तम् | श्रीमतः	@! कदा आगच्छति ?	यात्रा	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-037	8	ii	f	sg	श्रीमती	श्रीमती	श्रीमति	श्रीमति	श्रीमती | श्रीमतीम् | श्रीमत्याः	@! एतत् पुस्तकं स्वीकरोतु ।	गृहम्	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-038	8	at	m	sg	भगवान्	भगवत्	भगवन्	भगवन्	भगवान् | भगवन्तम् | भगवतः	हे @! ज्ञानं ददातु ।	मन्दिरम्	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-039	8	aa	f	sg	अम्बा	अम्बा	अम्ब	अम्ब	अम्बा | अम्बाम् | अम्बायाः	@! अहं क्षीरं पिबामि ।	गृहम्	address	2	original	editorial_draft	True	standalone_before_sandhi
+v8-address-040	8	ii	f	sg	भवती	भवती	भवति	भवति	भवती | भवतीम् | भवत्याः	@! एतत् वाक्यं पठतु ।	विद्यालयः	address	2	original	editorial_draft	True	standalone_before_sandhi

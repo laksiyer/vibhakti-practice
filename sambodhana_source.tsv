@@ -1,0 +1,31 @@
+id	vibhakti	page	item_no	prompt_original	lemma_display	dictionary_lemma	answer	accepted_answers	completed_sentence	gender	number	stem_class	relation	base_difficulty	review_status	notes
+8-81-01	8	81	1	___!(देवः) कृपां करोतु ।	देवः	देव	देव	देव	देव! कृपां करोतु ।	m	sg	a	address	1	transcribed_teacher_review_pending	
+8-81-02	8	81	2	___!(मणिकण्ठः) भवतः पुस्तकं कुत्र ?	मणिकण्ठः	मणिकण्ठ	मणिकण्ठ	मणिकण्ठ	मणिकण्ठ! भवतः पुस्तकं कुत्र ?	m	sg	a	address	1	transcribed_teacher_review_pending	
+8-81-03	8	81	3	___!(विशालः) अत्र आगच्छति वा ?	विशालः	विशाल	विशाल	विशाल	विशाल! अत्र आगच्छति वा ?	m	sg	a	address	1	transcribed_teacher_review_pending	
+8-81-04	8	81	4	___!(महाराजः) आज्ञापयतु ।	महाराजः	महाराज	महाराज	महाराज	महाराज! आज्ञापयतु ।	m	sg	a	address	1	transcribed_teacher_review_pending	
+8-81-05	8	81	5	___!(श्रीमान्) गणितं पाठयतु ।	श्रीमान्	श्रीमत्	श्रीमन्	श्रीमन्	श्रीमन्! गणितं पाठयतु ।	m	sg	at	address	2	transcribed_teacher_review_pending	
+8-81-06	8	81	6	हे ___!(गुरुः) आशीर्वादं करोतु ।	गुरुः	गुरु	गुरो	गुरो	हे गुरो! आशीर्वादं करोतु ।	m	sg	u	address	2	transcribed_teacher_review_pending	
+8-81-07	8	81	7	___!(मान्या) लेखनी अस्ति वा ?	मान्या	मान्या	मान्ये	मान्ये	मान्ये! लेखनी अस्ति वा ?	f	sg	aa	address	1	transcribed_teacher_review_pending	
+8-81-08	8	81	8	___!(भगिनी) उत्तरं वदतु ।	भगिनी	भगिनी	भगिनि	भगिनि	भगिनि! उत्तरं वदतु ।	f	sg	ii	address	1	transcribed_teacher_review_pending	
+8-81-09	8	81	9	___!(श्रीमती) चायं पिबति किल ?	श्रीमती	श्रीमती	श्रीमति	श्रीमति	श्रीमति! चायं पिबति किल ?	f	sg	ii	address	1	transcribed_teacher_review_pending	
+8-81-10	8	81	10	___!(आर्या) संशयनिवारणं करोतु कृपया ।	आर्या	आर्या	आर्ये	आर्ये	आर्ये! संशयनिवारणं करोतु कृपया ।	f	sg	aa	address	1	transcribed_teacher_review_pending	
+8-82-11	8	82	11	भोः ___!(मित्रम्) मधुरं खादतु ।	मित्रम्	मित्र	मित्र	मित्र	भोः मित्र! मधुरं खादतु ।	n	sg	a	address	1	transcribed_teacher_review_pending	
+8-82-12	8	82	12	___!(भगवान्) रक्षतु सर्वान् ।	भगवान्	भगवत्	भगवन्	भगवन्	भगवन्! रक्षतु सर्वान् ।	m	sg	at	address	2	transcribed_teacher_review_pending	
+8-82-13	8	82	13	___!(मुनिश्रेष्ठः) अनुग्रहं करोतु ।	मुनिश्रेष्ठः	मुनिश्रेष्ठ	मुनिश्रेष्ठ	मुनिश्रेष्ठ	मुनिश्रेष्ठ! अनुग्रहं करोतु ।	m	sg	a	address	1	transcribed_teacher_review_pending	
+8-82-14	8	82	14	अयि ___!(सखी) क्रीडामः वा ?	सखी	सखी	सखि	सखि	अयि सखि! क्रीडामः वा ?	f	sg	ii	address	1	transcribed_teacher_review_pending	
+8-82-15	8	82	15	___!(आर्यः) मार्गं दर्शयतु ।	आर्यः	आर्य	आर्य	आर्य	आर्य! मार्गं दर्शयतु ।	m	sg	a	address	1	transcribed_teacher_review_pending	
+8-82-16	8	82	16	___!(आर्यपुत्रः) तत्र पश्यतु ।	आर्यपुत्रः	आर्यपुत्र	आर्यपुत्र	आर्यपुत्र	आर्यपुत्र! तत्र पश्यतु ।	m	sg	a	address	1	transcribed_teacher_review_pending	
+8-82-17	8	82	17	___!(लता) पुस्तकं ददातु ।	लता	लता	लते	लते	लते! पुस्तकं ददातु ।	f	sg	aa	address	1	transcribed_teacher_review_pending	
+8-82-18	8	82	18	___!(गौरी) साहाय्यं करोतु ।	गौरी	गौरी	गौरि	गौरि	गौरि! साहाय्यं करोतु ।	f	sg	ii	address	1	transcribed_teacher_review_pending	
+8-82-19	8	82	19	___!(अम्बा) क्षीरं ददातु ।	अम्बा	अम्बा	अम्ब	अम्ब	अम्ब! क्षीरं ददातु ।	f	sg	aa	address	2	transcribed_teacher_review_pending	Special form: अम्ब (not regular आकारान्त pattern).
+8-82-20	8	82	20	___!(माता) एतत् स्वीकरोति वा ?	माता	मातृ	मातः	मातः	मातः! एतत् स्वीकरोति वा ?	f	sg	r	address	2	transcribed_teacher_review_pending	
+8-82-21	8	82	21	___!(पिता) माम् अपि नयतु ।	पिता	पितृ	पितः	पितः	पितः! माम् अपि नयतु ।	m	sg	r	address	2	transcribed_teacher_review_pending	
+8-82-22	8	82	22	___!(आचार्याः) पाठयन्तु ।	आचार्याः	आचार्य	आचार्याः	आचार्याः	आचार्याः! पाठयन्तु ।	m	pl	a	address	1	transcribed_teacher_review_pending	
+8-82-23	8	82	23	___!(महोदयाः) मम गृहम् आगच्छन्तु ।	महोदयाः	महोदय	महोदयाः	महोदयाः	महोदयाः! मम गृहम् आगच्छन्तु ।	m	pl	a	address	1	transcribed_teacher_review_pending	
+8-82-24	8	82	24	___!(भगिन्यः) एतत् अन्यत्र स्थापयन्तु ।	भगिन्यः	भगिनी	भगिन्यः	भगिन्यः	भगिन्यः! एतत् अन्यत्र स्थापयन्तु ।	f	pl	ii	address	1	transcribed_teacher_review_pending	
+8-82-25	8	82	25	___!(महिलाः) भवत्यः पाकं कुर्वन्ति वा ?	महिलाः	महिला	महिलाः	महिलाः	महिलाः! भवत्यः पाकं कुर्वन्ति वा ?	f	pl	aa	address	1	transcribed_teacher_review_pending	
+8-82-26	8	82	26	___!(भवान्) उपरि गच्छतु ।	भवान्	भवत्	भवन्	भवन्	भवन्! उपरि गच्छतु ।	m	sg	at	address	2	transcribed_teacher_review_pending	
+8-82-27	8	82	27	___!(मित्राणि) सम्यक् खादन्तु ।	मित्राणि	मित्र	मित्राणि	मित्राणि	मित्राणि! सम्यक् खादन्तु ।	n	pl	a	address	1	transcribed_teacher_review_pending	
+8-82-28	8	82	28	___!(भवती) पाठं लिखतु ।	भवती	भवती	भवति	भवति	भवति! पाठं लिखतु ।	f	sg	ii	address	1	transcribed_teacher_review_pending	
+8-82-29	8	82	29	___!(जनाः) पङ्क्तिशः उत्तिष्ठन्तु ।	जनाः	जन	जनाः	जनाः	जनाः! पङ्क्तिशः उत्तिष्ठन्तु ।	m	pl	a	address	1	transcribed_teacher_review_pending	
+8-82-30	8	82	30	___!(स्वामी) मम वचनं शृणोतु कृपया ।	स्वामी	स्वामिन्	स्वामिन्	स्वामिन्	स्वामिन्! मम वचनं शृणोतु कृपया ।	m	sg	in	address	2	transcribed_teacher_review_pending	

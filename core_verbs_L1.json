@@ -1,0 +1,371 @@
+[
+  {
+    "id": "L1-V-001",
+    "present": "पठति",
+    "priority": "core",
+    "ktva_or_lyap": "पठित्वा",
+    "tumun": "पठितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-002",
+    "present": "क्रीडति",
+    "priority": "core",
+    "ktva_or_lyap": "क्रीडित्वा",
+    "tumun": "क्रीडितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-003",
+    "present": "भवति",
+    "priority": "core",
+    "ktva_or_lyap": "भूत्वा",
+    "tumun": "भवितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-004",
+    "present": "अस्ति",
+    "priority": "core",
+    "ktva_or_lyap": "भूत्वा",
+    "tumun": "भवितुम्",
+    "review_status": "draft",
+    "notes": "Source uses भूत्वा / भवितुम् for अस्ति (suppletive forms)."
+  },
+  {
+    "id": "L1-V-005",
+    "present": "लिखति",
+    "priority": "core",
+    "ktva_or_lyap": "लिखित्वा",
+    "tumun": "लेखितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-006",
+    "present": "खादति",
+    "priority": "core",
+    "ktva_or_lyap": "खादित्वा",
+    "tumun": "खादितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-007",
+    "present": "मिलति",
+    "priority": "core",
+    "ktva_or_lyap": "मिलित्वा",
+    "tumun": "मेलितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-008",
+    "present": "हसति",
+    "priority": "core",
+    "ktva_or_lyap": "हसित्वा",
+    "tumun": "हसितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-009",
+    "present": "निन्दति",
+    "priority": "core",
+    "ktva_or_lyap": "निन्दित्वा",
+    "tumun": "निन्दितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-010",
+    "present": "धावति",
+    "priority": "core",
+    "ktva_or_lyap": "धावित्वा",
+    "tumun": "धावितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-011",
+    "present": "पतति",
+    "priority": "core",
+    "ktva_or_lyap": "पतित्वा",
+    "tumun": "पतितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-012",
+    "present": "नयति",
+    "priority": "core",
+    "ktva_or_lyap": "नीत्वा",
+    "tumun": "नेतुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-013",
+    "present": "आनयति",
+    "priority": "core",
+    "ktva_or_lyap": "आनीय",
+    "tumun": "आनेतुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-014",
+    "present": "वदति",
+    "priority": "core",
+    "ktva_or_lyap": "उक्त्वा",
+    "tumun": "वक्तुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-015",
+    "present": "स्मरति",
+    "priority": "core",
+    "ktva_or_lyap": "स्मृत्वा",
+    "tumun": "स्मर्तुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-016",
+    "present": "गच्छति",
+    "priority": "core",
+    "ktva_or_lyap": "गत्वा",
+    "tumun": "गन्तुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-017",
+    "present": "आगच्छति",
+    "priority": "core",
+    "ktva_or_lyap": "आगत्य",
+    "tumun": "आगन्तुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-018",
+    "present": "इच्छति",
+    "priority": "core",
+    "ktva_or_lyap": "इष्ट्वा",
+    "tumun": "एष्टुम्",
+    "review_status": "draft",
+    "notes": "Review less familiar forms before teaching."
+  },
+  {
+    "id": "L1-V-019",
+    "present": "उत्तिष्ठति",
+    "priority": "core",
+    "ktva_or_lyap": "उत्थाय",
+    "tumun": "उत्थातुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-020",
+    "present": "पिबति",
+    "priority": "core",
+    "ktva_or_lyap": "पीत्वा",
+    "tumun": "पातुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-021",
+    "present": "त्यजति",
+    "priority": "core",
+    "ktva_or_lyap": "त्यक्त्वा",
+    "tumun": "त्यक्तुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-022",
+    "present": "पश्यति",
+    "priority": "core",
+    "ktva_or_lyap": "दृष्ट्वा",
+    "tumun": "द्रष्टुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-023",
+    "present": "उपविशति",
+    "priority": "core",
+    "ktva_or_lyap": "उपविश्य",
+    "tumun": "उपवेष्टुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-024",
+    "present": "ददाति",
+    "priority": "core",
+    "ktva_or_lyap": "दत्त्वा",
+    "tumun": "दातुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-025",
+    "present": "पृच्छति",
+    "priority": "core",
+    "ktva_or_lyap": "पृष्ट्वा",
+    "tumun": "प्रष्टुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-026",
+    "present": "क्रीणाति",
+    "priority": "core",
+    "ktva_or_lyap": "क्रीत्वा",
+    "tumun": "क्रेतुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-027",
+    "present": "जानाति",
+    "priority": "core",
+    "ktva_or_lyap": "ज्ञात्वा",
+    "tumun": "ज्ञातुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-028",
+    "present": "निद्राति",
+    "priority": "core",
+    "ktva_or_lyap": "निद्राय",
+    "tumun": "निद्रातुम्",
+    "review_status": "draft",
+    "notes": "Review less familiar forms before teaching."
+  },
+  {
+    "id": "L1-V-029",
+    "present": "करोति",
+    "priority": "core",
+    "ktva_or_lyap": "कृत्वा",
+    "tumun": "कर्तुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-030",
+    "present": "स्वीकरोति",
+    "priority": "core",
+    "ktva_or_lyap": "स्वीकृत्य",
+    "tumun": "स्वीकर्तुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-031",
+    "present": "शृणोति",
+    "priority": "core",
+    "ktva_or_lyap": "श्रुत्वा",
+    "tumun": "श्रोतुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-032",
+    "present": "गृह्णाति",
+    "priority": "core",
+    "ktva_or_lyap": "गृहीत्वा",
+    "tumun": "ग्रहीतुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-033",
+    "present": "रोदिति",
+    "priority": "core",
+    "ktva_or_lyap": "रुदित्वा",
+    "tumun": "रोदितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-034",
+    "present": "शक्नोति",
+    "priority": "core",
+    "ktva_or_lyap": "शक्त्वा",
+    "tumun": "शक्तुम्",
+    "review_status": "draft",
+    "notes": "Review less familiar forms before teaching."
+  },
+  {
+    "id": "L1-V-035",
+    "present": "पूजयति",
+    "priority": "core",
+    "ktva_or_lyap": "पूजयित्वा",
+    "tumun": "पूजयितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-036",
+    "present": "प्रेषयति",
+    "priority": "core",
+    "ktva_or_lyap": "प्रेषयित्वा",
+    "tumun": "प्रेषयितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-037",
+    "present": "प्रक्षालयति",
+    "priority": "core",
+    "ktva_or_lyap": "प्रक्षाल्य",
+    "tumun": "प्रक्षालयितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-038",
+    "present": "स्थापयति",
+    "priority": "core",
+    "ktva_or_lyap": "स्थापयित्वा",
+    "tumun": "स्थापयितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-039",
+    "present": "सूचयति",
+    "priority": "core",
+    "ktva_or_lyap": "सूचयित्वा",
+    "tumun": "सूचयितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-040",
+    "present": "तर्जयति",
+    "priority": "core",
+    "ktva_or_lyap": "तर्जयित्वा",
+    "tumun": "तर्जयितुम्",
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "L1-V-041",
+    "present": "आह्वयति",
+    "priority": "core",
+    "ktva_or_lyap": "आहूय",
+    "tumun": "आह्वातुम्",
+    "review_status": "draft",
+    "notes": ""
+  }
+]

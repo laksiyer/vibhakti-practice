@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "v8-address-001",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "बालकः",
+    "dictionary_lemma": "बालक",
+    "answer": "बालक",
+    "accepted_answers": [
+      "बालक"
+    ],
+    "distractors": [
+      "बालकः",
+      "बालकम्",
+      "बालकस्य"
+    ],
+    "template": "@! जलं पिबतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-002",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "बालिका",
+    "dictionary_lemma": "बालिका",
+    "answer": "बालिके",
+    "accepted_answers": [
+      "बालिके"
+    ],
+    "distractors": [
+      "बालिका",
+      "बालिकाम्",
+      "बालिकायाः"
+    ],
+    "template": "@! चित्रं पश्यतु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-003",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "pl",
+    "lemma_display": "छात्राः",
+    "dictionary_lemma": "छात्र",
+    "answer": "छात्राः",
+    "accepted_answers": [
+      "छात्राः"
+    ],
+    "distractors": [
+      "छात्रान्",
+      "छात्राणाम्",
+      "छात्रेषु"
+    ],
+    "template": "@! पाठं पठन्तु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-004",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "रमा",
+    "dictionary_lemma": "रमा",
+    "answer": "रमे",
+    "accepted_answers": [
+      "रमे"
+    ],
+    "distractors": [
+      "रमा",
+      "रमाम्",
+      "रमायाम्"
+    ],
+    "template": "@! अत्र उपविशतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-005",
+    "vibhakti": 8,
+    "stem_class": "ii",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "भगिनी",
+    "dictionary_lemma": "भगिनी",
+    "answer": "भगिनि",
+    "accepted_answers": [
+      "भगिनि"
+    ],
+    "distractors": [
+      "भगिनी",
+      "भगिनीम्",
+      "भगिन्याः"
+    ],
+    "template": "@! एतत् चित्रं पश्यतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-006",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "n",
+    "number": "pl",
+    "lemma_display": "मित्राणि",
+    "dictionary_lemma": "मित्र",
+    "answer": "मित्राणि",
+    "accepted_answers": [
+      "मित्राणि"
+    ],
+    "distractors": [
+      "मित्राणाम्",
+      "मित्रेषु",
+      "मित्रैः"
+    ],
+    "template": "@! आगच्छन्तु, क्रीडामः ।",
+    "scene": "उद्यानम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-007",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "शिक्षकः",
+    "dictionary_lemma": "शिक्षक",
+    "answer": "शिक्षक",
+    "accepted_answers": [
+      "शिक्षक"
+    ],
+    "distractors": [
+      "शिक्षकः",
+      "शिक्षकम्",
+      "शिक्षके"
+    ],
+    "template": "@! कथां वदतु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-008",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "अध्यापिका",
+    "dictionary_lemma": "अध्यापिका",
+    "answer": "अध्यापिके",
+    "accepted_answers": [
+      "अध्यापिके"
+    ],
+    "distractors": [
+      "अध्यापिका",
+      "अध्यापिकाम्",
+      "अध्यापिकायाः"
+    ],
+    "template": "@! मम प्रश्नं शृणोतु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-009",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "pl",
+    "lemma_display": "बालिकाः",
+    "dictionary_lemma": "बालिका",
+    "answer": "बालिकाः",
+    "accepted_answers": [
+      "बालिकाः"
+    ],
+    "distractors": [
+      "बालिकानाम्",
+      "बालिकासु",
+      "बालिकाभिः"
+    ],
+    "template": "@! पुस्तकानि स्थापयन्तु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-010",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "रामः",
+    "dictionary_lemma": "राम",
+    "answer": "राम",
+    "accepted_answers": [
+      "राम"
+    ],
+    "distractors": [
+      "रामः",
+      "रामम्",
+      "रामस्य"
+    ],
+    "template": "@! फलानि आनयतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-011",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "सीता",
+    "dictionary_lemma": "सीता",
+    "answer": "सीते",
+    "accepted_answers": [
+      "सीते"
+    ],
+    "distractors": [
+      "सीता",
+      "सीताम्",
+      "सीतायाम्"
+    ],
+    "template": "@! एतत् फलं स्वीकरोतु ।",
+    "scene": "आपणः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-012",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "pl",
+    "lemma_display": "शिक्षकाः",
+    "dictionary_lemma": "शिक्षक",
+    "answer": "शिक्षकाः",
+    "accepted_answers": [
+      "शिक्षकाः"
+    ],
+    "distractors": [
+      "शिक्षकान्",
+      "शिक्षकाणाम्",
+      "शिक्षकेषु"
+    ],
+    "template": "@! अत्र उपविशन्तु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-013",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "महोदया",
+    "dictionary_lemma": "महोदया",
+    "answer": "महोदये",
+    "accepted_answers": [
+      "महोदये"
+    ],
+    "distractors": [
+      "महोदया",
+      "महोदयाम्",
+      "महोदयायाः"
+    ],
+    "template": "@! किं क्रीणाति ?",
+    "scene": "आपणः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-014",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "n",
+    "number": "sg",
+    "lemma_display": "मित्रम्",
+    "dictionary_lemma": "मित्र",
+    "answer": "मित्र",
+    "accepted_answers": [
+      "मित्र"
+    ],
+    "distractors": [
+      "मित्रम्",
+      "मित्रस्य",
+      "मित्रे"
+    ],
+    "template": "@! मम पुस्तकम् अस्ति वा ?",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-015",
+    "vibhakti": 8,
+    "stem_class": "ii",
+    "gender": "f",
+    "number": "pl",
+    "lemma_display": "भगिन्यः",
+    "dictionary_lemma": "भगिनी",
+    "answer": "भगिन्यः",
+    "accepted_answers": [
+      "भगिन्यः"
+    ],
+    "distractors": [
+      "भगिनीः",
+      "भगिनीनाम्",
+      "भगिनीषु"
+    ],
+    "template": "@! गीतं शृण्वन्तु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-016",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "pl",
+    "lemma_display": "बालकाः",
+    "dictionary_lemma": "बालक",
+    "answer": "बालकाः",
+    "accepted_answers": [
+      "बालकाः"
+    ],
+    "distractors": [
+      "बालकान्",
+      "बालकानाम्",
+      "बालकेषु"
+    ],
+    "template": "@! मन्दं धावन्तु ।",
+    "scene": "उद्यानम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-017",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "अध्यापकः",
+    "dictionary_lemma": "अध्यापक",
+    "answer": "अध्यापक",
+    "accepted_answers": [
+      "अध्यापक"
+    ],
+    "distractors": [
+      "अध्यापकः",
+      "अध्यापकम्",
+      "अध्यापकस्य"
+    ],
+    "template": "@! कृपया पुनः वदतु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-018",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "pl",
+    "lemma_display": "महिलाः",
+    "dictionary_lemma": "महिला",
+    "answer": "महिलाः",
+    "accepted_answers": [
+      "महिलाः"
+    ],
+    "distractors": [
+      "महिलानाम्",
+      "महिलासु",
+      "महिलाभिः"
+    ],
+    "template": "@! पुष्पाणि आनयन्तु ।",
+    "scene": "उत्सवः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-019",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "गीता",
+    "dictionary_lemma": "गीता",
+    "answer": "गीते",
+    "accepted_answers": [
+      "गीते"
+    ],
+    "distractors": [
+      "गीता",
+      "गीताम्",
+      "गीतायाः"
+    ],
+    "template": "@! पत्रं लिखतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-020",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "छात्रः",
+    "dictionary_lemma": "छात्र",
+    "answer": "छात्र",
+    "accepted_answers": [
+      "छात्र"
+    ],
+    "distractors": [
+      "छात्रः",
+      "छात्रम्",
+      "छात्रस्य"
+    ],
+    "template": "@! प्रश्नं पृच्छतु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-021",
+    "vibhakti": 8,
+    "stem_class": "ii",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "देवी",
+    "dictionary_lemma": "देवी",
+    "answer": "देवि",
+    "accepted_answers": [
+      "देवि"
+    ],
+    "distractors": [
+      "देवी",
+      "देवीम्",
+      "देव्याः"
+    ],
+    "template": "हे @! मां रक्षतु ।",
+    "scene": "मन्दिरम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-022",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "महोदयः",
+    "dictionary_lemma": "महोदय",
+    "answer": "महोदय",
+    "accepted_answers": [
+      "महोदय"
+    ],
+    "distractors": [
+      "महोदयः",
+      "महोदयम्",
+      "महोदयस्य"
+    ],
+    "template": "@! विद्यालयः कुत्र अस्ति ?",
+    "scene": "यात्रा",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-023",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "pl",
+    "lemma_display": "आचार्याः",
+    "dictionary_lemma": "आचार्य",
+    "answer": "आचार्याः",
+    "accepted_answers": [
+      "आचार्याः"
+    ],
+    "distractors": [
+      "आचार्यान्",
+      "आचार्याणाम्",
+      "आचार्येषु"
+    ],
+    "template": "@! अस्माकं प्रश्नं शृण्वन्तु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-024",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "पुत्रः",
+    "dictionary_lemma": "पुत्र",
+    "answer": "पुत्र",
+    "accepted_answers": [
+      "पुत्र"
+    ],
+    "distractors": [
+      "पुत्रः",
+      "पुत्रम्",
+      "पुत्रस्य"
+    ],
+    "template": "@! भोजनं खादतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-025",
+    "vibhakti": 8,
+    "stem_class": "ii",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "पुत्री",
+    "dictionary_lemma": "पुत्री",
+    "answer": "पुत्रि",
+    "accepted_answers": [
+      "पुत्रि"
+    ],
+    "distractors": [
+      "पुत्री",
+      "पुत्रीम्",
+      "पुत्र्याः"
+    ],
+    "template": "@! शीघ्रम् आगच्छतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-026",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "लता",
+    "dictionary_lemma": "लता",
+    "answer": "लते",
+    "accepted_answers": [
+      "लते"
+    ],
+    "distractors": [
+      "लता",
+      "लताम्",
+      "लतायाः"
+    ],
+    "template": "@! पुष्पं पश्यतु ।",
+    "scene": "उद्यानम्",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-027",
+    "vibhakti": 8,
+    "stem_class": "a",
+    "gender": "m",
+    "number": "pl",
+    "lemma_display": "जनाः",
+    "dictionary_lemma": "जन",
+    "answer": "जनाः",
+    "accepted_answers": [
+      "जनाः"
+    ],
+    "distractors": [
+      "जनान्",
+      "जनानाम्",
+      "जनेषु"
+    ],
+    "template": "@! अत्र तिष्ठन्तु ।",
+    "scene": "उत्सवः",
+    "relation": "address",
+    "base_difficulty": 1,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-028",
+    "vibhakti": 8,
+    "stem_class": "ii",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "सखी",
+    "dictionary_lemma": "सखी",
+    "answer": "सखि",
+    "accepted_answers": [
+      "सखि"
+    ],
+    "distractors": [
+      "सखी",
+      "सख्याः",
+      "सख्याम्"
+    ],
+    "template": "@! अद्य कुत्र गच्छति ?",
+    "scene": "उद्यानम्",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-029",
+    "vibhakti": 8,
+    "stem_class": "u",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "गुरुः",
+    "dictionary_lemma": "गुरु",
+    "answer": "गुरो",
+    "accepted_answers": [
+      "गुरो"
+    ],
+    "distractors": [
+      "गुरुः",
+      "गुरुम्",
+      "गुरोः"
+    ],
+    "template": "हे @! श्लोकं पाठयतु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-030",
+    "vibhakti": 8,
+    "stem_class": "u",
+    "gender": "m",
+    "number": "pl",
+    "lemma_display": "गुरवः",
+    "dictionary_lemma": "गुरु",
+    "answer": "गुरवः",
+    "accepted_answers": [
+      "गुरवः"
+    ],
+    "distractors": [
+      "गुरून्",
+      "गुरूणाम्",
+      "गुरुषु"
+    ],
+    "template": "@! अस्माकं पाठं शृण्वन्तु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-031",
+    "vibhakti": 8,
+    "stem_class": "r",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "पिता",
+    "dictionary_lemma": "पितृ",
+    "answer": "पितः",
+    "accepted_answers": [
+      "पितः"
+    ],
+    "distractors": [
+      "पिता",
+      "पितरम्",
+      "पितुः"
+    ],
+    "template": "@! अहम् अपि आगच्छामि ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-032",
+    "vibhakti": 8,
+    "stem_class": "r",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "माता",
+    "dictionary_lemma": "मातृ",
+    "answer": "मातः",
+    "accepted_answers": [
+      "मातः"
+    ],
+    "distractors": [
+      "माता",
+      "मातरम्",
+      "मातुः"
+    ],
+    "template": "@! अहं पात्राणि प्रक्षालयामि ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-033",
+    "vibhakti": 8,
+    "stem_class": "i",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "कविः",
+    "dictionary_lemma": "कवि",
+    "answer": "कवे",
+    "accepted_answers": [
+      "कवे"
+    ],
+    "distractors": [
+      "कविः",
+      "कविम्",
+      "कवेः"
+    ],
+    "template": "@! श्लोकं वदतु ।",
+    "scene": "उत्सवः",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-034",
+    "vibhakti": 8,
+    "stem_class": "i",
+    "gender": "m",
+    "number": "pl",
+    "lemma_display": "कवयः",
+    "dictionary_lemma": "कवि",
+    "answer": "कवयः",
+    "accepted_answers": [
+      "कवयः"
+    ],
+    "distractors": [
+      "कवीन्",
+      "कवीनाम्",
+      "कविषु"
+    ],
+    "template": "@! अत्र आगच्छन्तु ।",
+    "scene": "उत्सवः",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-035",
+    "vibhakti": 8,
+    "stem_class": "in",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "स्वामी",
+    "dictionary_lemma": "स्वामिन्",
+    "answer": "स्वामिन्",
+    "accepted_answers": [
+      "स्वामिन्"
+    ],
+    "distractors": [
+      "स्वामी",
+      "स्वामिनम्",
+      "स्वामिनः"
+    ],
+    "template": "@! उपदिशतु कृपया ।",
+    "scene": "मन्दिरम्",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-036",
+    "vibhakti": 8,
+    "stem_class": "at",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "श्रीमान्",
+    "dictionary_lemma": "श्रीमत्",
+    "answer": "श्रीमन्",
+    "accepted_answers": [
+      "श्रीमन्"
+    ],
+    "distractors": [
+      "श्रीमान्",
+      "श्रीमन्तम्",
+      "श्रीमतः"
+    ],
+    "template": "@! कदा आगच्छति ?",
+    "scene": "यात्रा",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-037",
+    "vibhakti": 8,
+    "stem_class": "ii",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "श्रीमती",
+    "dictionary_lemma": "श्रीमती",
+    "answer": "श्रीमति",
+    "accepted_answers": [
+      "श्रीमति"
+    ],
+    "distractors": [
+      "श्रीमती",
+      "श्रीमतीम्",
+      "श्रीमत्याः"
+    ],
+    "template": "@! एतत् पुस्तकं स्वीकरोतु ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-038",
+    "vibhakti": 8,
+    "stem_class": "at",
+    "gender": "m",
+    "number": "sg",
+    "lemma_display": "भगवान्",
+    "dictionary_lemma": "भगवत्",
+    "answer": "भगवन्",
+    "accepted_answers": [
+      "भगवन्"
+    ],
+    "distractors": [
+      "भगवान्",
+      "भगवन्तम्",
+      "भगवतः"
+    ],
+    "template": "हे @! ज्ञानं ददातु ।",
+    "scene": "मन्दिरम्",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-039",
+    "vibhakti": 8,
+    "stem_class": "aa",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "अम्बा",
+    "dictionary_lemma": "अम्बा",
+    "answer": "अम्ब",
+    "accepted_answers": [
+      "अम्ब"
+    ],
+    "distractors": [
+      "अम्बा",
+      "अम्बाम्",
+      "अम्बायाः"
+    ],
+    "template": "@! अहं क्षीरं पिबामि ।",
+    "scene": "गृहम्",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  },
+  {
+    "id": "v8-address-040",
+    "vibhakti": 8,
+    "stem_class": "ii",
+    "gender": "f",
+    "number": "sg",
+    "lemma_display": "भवती",
+    "dictionary_lemma": "भवती",
+    "answer": "भवति",
+    "accepted_answers": [
+      "भवति"
+    ],
+    "distractors": [
+      "भवती",
+      "भवतीम्",
+      "भवत्याः"
+    ],
+    "template": "@! एतत् वाक्यं पठतु ।",
+    "scene": "विद्यालयः",
+    "relation": "address",
+    "base_difficulty": 2,
+    "source": "original",
+    "review_status": "editorial_draft",
+    "mixed_ok": true,
+    "prompt_convention": "standalone_before_sandhi"
+  }
+]
