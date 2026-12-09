@@ -1,0 +1,142 @@
+[
+  {
+    "id": "MID1-01",
+    "topic": "gender",
+    "source_text": "पाठः →_______________________________________________________",
+    "answer": "सः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-02",
+    "topic": "gender",
+    "source_text": "माला →_______________________________________________________",
+    "answer": "सा",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-03",
+    "topic": "gender",
+    "source_text": "लेखः →__________________________________________________",
+    "answer": "सः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-04",
+    "topic": "gender",
+    "source_text": "नेत्रम् →__________________________________________________",
+    "answer": "तत्",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-05",
+    "topic": "gender",
+    "source_text": "दूरवाणी →__________________________________________________",
+    "answer": "सा",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-06",
+    "topic": "gender",
+    "source_text": "लेखनी →__________________________________________________",
+    "answer": "सा",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-07",
+    "topic": "gender",
+    "source_text": "लेखकः →__________________________________________________",
+    "answer": "सः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-08",
+    "topic": "gender",
+    "source_text": "भवनम् →__________________________________________________",
+    "answer": "तत्",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-09",
+    "topic": "gender",
+    "source_text": "मापिका →__________________________________________________",
+    "answer": "सा",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID1-10",
+    "topic": "gender",
+    "source_text": "हस्तः →__________________________________________________",
+    "answer": "सः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-01",
+    "topic": "genitive",
+    "source_text": "बालिका → __________________ पुस्तकम्",
+    "answer": "बालिकायाः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-02",
+    "topic": "genitive",
+    "source_text": "रमेशः → __________________ पुस्तकम्",
+    "answer": "रमेशस्य",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-03",
+    "topic": "genitive",
+    "source_text": "रमा → __________________ पुस्तकम्",
+    "answer": "रमायाः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-04",
+    "topic": "genitive",
+    "source_text": "मालती → __________________ पुस्तकम्",
+    "answer": "मालत्याः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-05",
+    "topic": "genitive",
+    "source_text": "देवी → __________________ पुस्तकम्",
+    "answer": "देव्याः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-06",
+    "topic": "genitive",
+    "source_text": "सः → __________________ पुस्तकम्",
+    "answer": "तस्य",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-07",
+    "topic": "genitive",
+    "source_text": "सा → __________________ पुस्तकम्",
+    "answer": "तस्याः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-08",
+    "topic": "genitive",
+    "source_text": "एषा → __________________ पुस्तकम्",
+    "answer": "एतस्याः",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-09",
+    "topic": "genitive",
+    "source_text": "तत् → __________________ पुस्तकम्",
+    "answer": "तस्य",
+    "review_status": "draft"
+  },
+  {
+    "id": "MID2-10",
+    "topic": "genitive",
+    "source_text": "एतत् → __________________ पुस्तकम्",
+    "answer": "एतस्य",
+    "review_status": "draft"
+  }
+]

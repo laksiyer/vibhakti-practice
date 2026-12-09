@@ -1,0 +1,162 @@
+[
+  {
+    "id": "REL-01",
+    "term": "श्वशुरः",
+    "definition": "पत्युः पिता, पत्न्याः पिता वा",
+    "english_as_printed": "Father-in-law",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-02",
+    "term": "जामाता",
+    "definition": "पुत्र्याः पतिः",
+    "english_as_printed": "Daughter’s husband",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-03",
+    "term": "श्वश्रूः",
+    "definition": "पत्न्याः माता पत्युः माता वा",
+    "english_as_printed": "Mother-in-law",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-04",
+    "term": "पितामहः",
+    "definition": "पितुः पिता",
+    "english_as_printed": "Father’s father",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-05",
+    "term": "मातामहः",
+    "definition": "मातुः पिता",
+    "english_as_printed": "Mother’s father",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-06",
+    "term": "पौत्रः",
+    "definition": "पुत्रस्य पुत्रः",
+    "english_as_printed": "Son’s son",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-07",
+    "term": "दौहित्रः",
+    "definition": "पुत्र्याः पुत्रः",
+    "english_as_printed": "Daughter’s son",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-08",
+    "term": "पितामही",
+    "definition": "पितुः माता",
+    "english_as_printed": "Father’s mother",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-09",
+    "term": "मतामही",
+    "definition": "मातुः माता",
+    "english_as_printed": "Mother’s mother",
+    "notes": "Suggested spelling मातामही",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-10",
+    "term": "देवरः",
+    "definition": "पत्युः सहोदरः",
+    "english_as_printed": "Husband’s brother",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-11",
+    "term": "भ्रातृजाया",
+    "definition": "सहोदरस्य पत्नी",
+    "english_as_printed": "Brother’s wife",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-12",
+    "term": "याता",
+    "definition": "देवरस्य पत्नी",
+    "english_as_printed": "Husband’s brother’s wife",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-13",
+    "term": "आवुत्तः",
+    "definition": "भगिन्याः पतिः",
+    "english_as_printed": "Sister’s husband",
+    "notes": "Check spelling/variant before use.",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-14",
+    "term": "भागिनेयः",
+    "definition": "भगिन्याः पुत्रः",
+    "english_as_printed": "Daughter’s son",
+    "notes": "English gloss should be sister’s son (as Sanskrit definition says).",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-15",
+    "term": "श्यालः",
+    "definition": "पत्न्याः सहोदरः",
+    "english_as_printed": "Wife’s brother",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-16",
+    "term": "पितृव्यः",
+    "definition": "पितुः सहोदरः",
+    "english_as_printed": "Father’s brother",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-17",
+    "term": "मातुलः",
+    "definition": "मातुः सहोदरः",
+    "english_as_printed": "Mother’s brother",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-18",
+    "term": "विमाता",
+    "definition": "मातुः  सपत्नी",
+    "english_as_printed": "Step mother",
+    "notes": "Definition uses mother’s co-wife; stepmother gloss retained.",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-19",
+    "term": "ननान्दा",
+    "definition": "पत्युः भगिनी",
+    "english_as_printed": "Husband’s sister",
+    "notes": "",
+    "review_status": "draft"
+  },
+  {
+    "id": "REL-20",
+    "term": "स्नुषा",
+    "definition": "पुत्रस्य पत्नी",
+    "english_as_printed": "Son’s wife",
+    "notes": "",
+    "review_status": "draft"
+  }
+]

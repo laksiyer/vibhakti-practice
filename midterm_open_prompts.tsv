@@ -1,0 +1,10 @@
+id	prompt	answer_type	review_status
+MIDOPEN-01	भवान्/भवती प्रकोष्ठे किं किं पश्यति ?	open_response	draft
+MIDOPEN-02	भवतः गृहे पूजा अस्ति । भवान् आपणतः किं किम् आनयति ?	open_response	draft
+MIDOPEN-03	भवान् प्रवासार्थं गच्छति । तत्र किं किं नयति ?	open_response	draft
+MIDOPEN-04	भवान् ग्रन्थालयं गच्छति । तत्र किं किं पठति ?	open_response	draft
+MIDOPEN-05	बालकस्य परीक्षा अस्ति । सः किं किं पठति ?	open_response	draft
+MIDOPEN-06	भवतः/भवत्याः मित्रं प्रवासार्थं भारतं गच्छति । सः कुत्र कुत्र गच्छति ?	open_response	draft
+MIDOPEN-07	पुरतः, पृष्ठतः, वामतः, दक्षिणतः, उपरि, अधः, अन्तः, बहिः – इत्येतानि पदानि उपयुज्य वाक्यरचनां कुर्वन्तु ।	open_response	draft
+MIDOPEN-08	भवान्/भवती विरामकाले दीर्घं प्रवासं करोति । कुतः कुत्र कुत्र गच्छति ?	open_response	draft
+MIDOPEN-09	शीघ्रम्, मन्दम्, उच्चैः, शनैः, सम्यक्, समीचीनम्, उत्तमम्, सुन्दरम् – इत्येतानि पदानि उपयुज्य वाक्यरचनां कुर्वन्तु ।	open_response	draft

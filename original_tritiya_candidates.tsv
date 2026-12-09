@@ -1,0 +1,25 @@
+id	case	question	cue	answer	gender	number	stem	topic	origin	review_status
+NEW3-001	3	बालकः ____ पत्रं लिखति।	लेखनी	लेखन्या	f	sg	ई	करणम्	original	draft
+NEW3-002	3	सा ____ फलं खादति।	चमसः	चमसेन	m	sg	अ	करणम्	original	draft
+NEW3-003	3	छात्राः ____ विद्यालयं गच्छन्ति।	यानम्	यानेन	n	sg	अ	करणम्	original	draft
+NEW3-004	3	माता ____ शाकं कर्तयति।	छुरिका	छुरिकया	f	sg	आ	करणम्	original	draft
+NEW3-005	3	बालिकाः ____ क्रीडन्ति।	कन्दुकाः	कन्दुकैः	m	pl	अ	करणम्	original	draft
+NEW3-006	3	अहं ____ द्वारम् उद्घाटयामि।	कुञ्चिका	कुञ्चिकया	f	sg	आ	करणम्	original	draft
+NEW3-007	3	वयं ____ लिखामः।	अङ्कन्यः	अङ्कनीभिः	f	pl	ई	करणम्	original	draft
+NEW3-008	3	बालकाः ____ चित्राणि लिखन्ति।	कूर्चाः	कूर्चैः	m	pl	अ	करणम्	original	draft
+NEW3-009	3	सा ____ जलम् आनयति।	पात्रम्	पात्रेण	n	sg	अ	करणम्	original	draft
+NEW3-010	3	जनाः ____ नदीं तरन्ति।	नौकाः	नौकाभिः	f	pl	आ	करणम्	original	draft
+NEW3-011	3	बालिकाः ____ पुष्पाणि आनयन्ति।	पात्राणि	पात्रैः	n	pl	अ	करणम्	original	draft
+NEW3-012	3	अहं ____ पत्राणि प्रेषयामि।	सङ्गणकः	सङ्गणकेन	m	sg	अ	करणम्	original	draft
+NEW3-013	3	सा ____ सह मन्दिरं गच्छति।	भगिनी	भगिन्या	f	sg	ई	सह	original	draft
+NEW3-014	3	रामः ____ सह क्रीडति।	बालकाः	बालकैः	m	pl	अ	सह	original	draft
+NEW3-015	3	अहं ____ सह आपणं गच्छामि।	अम्बा	अम्बया	f	sg	आ	सह	original	draft
+NEW3-016	3	वयं ____ सह भोजनं कुर्मः।	मित्राणि	मित्रैः	n	pl	अ	सह	original	draft
+NEW3-017	3	बालकः ____ सह पुस्तकं पठति।	अध्यापकः	अध्यापकेन	m	sg	अ	सह	original	draft
+NEW3-018	3	सा ____ सह उद्यानं गच्छति।	सख्यः	सखीभिः	f	pl	ई	सह	original	draft
+NEW3-019	3	बालिका ____ सह गीतं गायति।	जननी	जनन्या	f	sg	ई	सह	original	draft
+NEW3-020	3	बालकाः ____ सह धावन्ति।	बालिकाः	बालिकाभिः	f	pl	आ	सह	original	draft
+NEW3-021	3	अहं ____ सह संस्कृतं पठामि।	मित्रम्	मित्रेण	n	sg	अ	सह	original	draft
+NEW3-022	3	जनाः ____ सह वदन्ति।	महिलाः	महिलाभिः	f	pl	आ	सह	original	draft
+NEW3-023	3	सा ____ फलं स्वीकरोति।	हस्तः	हस्तेन	m	sg	अ	करणम्	original	draft
+NEW3-024	3	छात्राः ____ उत्तराणि लिखन्ति।	लेखन्यः	लेखनीभिः	f	pl	ई	करणम्	original	draft

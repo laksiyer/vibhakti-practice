@@ -1,0 +1,23 @@
+id	pdf_page	source_text	cue	answer	case	number	origin	review_status	notes
+TREF-001	1	बालकः हस्तेन लिखति ।	हस्तः	हस्तेन	3	sg	source	draft	
+TREF-002	1	चित्रकारः कूर्चेन चित्रं निर्माति ।	कूर्चः	कूर्चेन	3	sg	source	draft	
+TREF-003	1	वृद्धा दण्डेन कुक्कुरं ताडयति ।	दण्डः	दण्डेन	3	sg	source	draft	
+TREF-004	1	बालकः चमसेन खादति ।	चमसः	चमसेन	3	sg	source	draft	
+TREF-005	2	व्याधः बाणेन प्रहरति	बाणः	बाणेन	3	sg	source	draft	
+TREF-006	2	आरक्षकः दण्डेन चोरं ताडयति ।	दण्डः	दण्डेन	3	sg	source	draft	
+TREF-007	2	वृद्धः उपनेत्रेण पश्यति ।	उपनेत्रम्	उपनेत्रेण	3	sg	source	draft	
+TREF-008	2	कृषकः हलेन कर्षति ।	हलम्	हलेन	3	sg	source	draft	
+TREF-009	3	वृद्धः (चषकः) ____ पिबति ।	चषकः	चषकेण	3	sg	source	draft	Answer supplied by editor
+TREF-010	3	भीमः (वृक्षः) ____ ताडयति ।	वृक्षः	वृक्षेण	3	sg	source	draft	Answer supplied by editor
+TREF-011	3	बालकः (मुखम्) ____ खादति ।	मुखम्	मुखेन	3	sg	source	draft	Answer supplied by editor
+TREF-012	3	रमेशः (वाहनम्) ____ आनयति ।	वाहनम्	वाहनेन	3	sg	source	draft	Answer supplied by editor
+TREF-013	3	जनकः (हस्तः) ____ ताडयति ।	हस्तः	हस्तेन	3	sg	source	draft	Answer supplied by editor
+TREF-014	3	व्याधः (बाणः) ____ मारयति ।	बाणः	बाणेन	3	sg	source	draft	Answer supplied by editor
+TREF-015	3	आरक्षकः (अश्वः) ____ गच्छति ।	अश्वः	अश्वेन	3	sg	source	draft	Answer supplied by editor
+TREF-016	3	नृपः (गजः) ____ आगच्छति ।	गजः	गजेन	3	sg	source	draft	Answer supplied by editor
+TREF-017	3	क्रीडकः (कन्दुकम्) ____ क्रीडति ।	कन्दुकम्	कन्दुकेन	3	sg	source	draft	Answer supplied by editor
+TREF-018	3	उद्यानकारः (जलम्) ____ सिञ्चति ।	जलम्	जलेन	3	sg	source	draft	Answer supplied by editor
+TREF-019	4	बालकः द्विचक्रिकया गच्छति ।	द्विचक्रिका	द्विचक्रिकया	3	sg	source	draft	
+TREF-020	4	आपणिकः तुलया तोलयति ।	तुला	तुलया	3	sg	source	draft	
+TREF-021	4	महिला छुरिकया कर्तयति ।	छुरिका	छुरिकया	3	sg	source	draft	
+TREF-022	4	परिचारकः कुञ्चिकया तालकम् उद्घाटयति ।	कुञ्चिका	कुञ्चिकया	3	sg	source	draft	

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "FINAL4-01",
+    "source_text": "शिक्षिका _____________________(सुधाखण्डः) फलके चित्रं लिखति ।",
+    "cue": "सुधाखण्डः",
+    "answer": "सुधाखण्डेन",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-02",
+    "source_text": "बालकः _______________________(द्विचक्रिका) मित्रगृहं गच्छति ।",
+    "cue": "द्विचक्रिका",
+    "answer": "द्विचक्रिकया",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-03",
+    "source_text": "भक्तः ________________________(स्थालिका) पुष्पाणि आनयति ।",
+    "cue": "स्थालिका",
+    "answer": "स्थालिकया",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-04",
+    "source_text": "पर्वदिने जनकः ___________________ (तोरणम्) द्वारम् अलङ्करोति ।",
+    "cue": "तोरणम्",
+    "answer": "तोरणेन",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-05",
+    "source_text": "सर्वे _________________(दूरवाणी) वार्ताः प्राप्नुवन्ति ।",
+    "cue": "दूरवाणी",
+    "answer": "दूरवाण्या",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-06",
+    "source_text": "भवतां गृहे पोलिकां ______________(शर्करा) पचन्ति किम् ?",
+    "cue": "शर्करा",
+    "answer": "शर्करया",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-07",
+    "source_text": "धनिकस्य गृहे घृतं _____________(चमसः) न, अपि तु __________(दर्वी) परिवेषयन्ति ।",
+    "cue": "चमसः",
+    "answer": "चमसेन",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-08",
+    "source_text": "धनिकस्य गृहे घृतं _____________(चमसः) न, अपि तु __________(दर्वी) परिवेषयन्ति ।",
+    "cue": "दर्वी",
+    "answer": "दर्व्या",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-09",
+    "source_text": "बालिका ____________(कन्दुकम्) क्रीडति, ___________(पाञ्चालिका) अपि क्रीडति ।",
+    "cue": "कन्दुकम्",
+    "answer": "कन्दुकेन",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-10",
+    "source_text": "बालिका ____________(कन्दुकम्) क्रीडति, ___________(पाञ्चालिका) अपि क्रीडति ।",
+    "cue": "पाञ्चालिका",
+    "answer": "पाञ्चालिकया",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-11",
+    "source_text": "सा __________(लेखणी) पदबन्धं पूरयति । [टिप्पणी – पदबन्धः = crossword]",
+    "cue": "लेखणी",
+    "answer": "लेखण्या",
+    "case": 3,
+    "review_status": "draft",
+    "notes": "Source spelling लेखणी retained; use लेखनी → लेखन्या for our standard vocabulary."
+  },
+  {
+    "id": "FINAL4-12",
+    "source_text": "मम मित्रम् ___________________(अङ्कनी) गृहपाठं लिखति ।",
+    "cue": "अङ्कनी",
+    "answer": "अङ्कन्या",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-13",
+    "source_text": "प्रतिदिनं (जननी) ______ सह अग्रजा पादभ्रमणं करोति ।",
+    "cue": "जननी",
+    "answer": "जनन्या",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-14",
+    "source_text": "चित्रलेखा (ऊर्वशी) ______ सह स्वर्गलोके वसति ।",
+    "cue": "ऊर्वशी",
+    "answer": "ऊर्वश्या",
+    "case": 3,
+    "review_status": "draft",
+    "notes": "Source spelling ऊर्वशी retained; common spelling उर्वशी → उर्वश्या."
+  },
+  {
+    "id": "FINAL4-15",
+    "source_text": "ऊर्वशी (चित्रलेखा) ______ सह भूमौ अवतरति ।",
+    "cue": "चित्रलेखा",
+    "answer": "चित्रलेखया",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-16",
+    "source_text": "विदूषकः (महाराजः) _______ सह उद्यानं गच्छति ।",
+    "cue": "महाराजः",
+    "answer": "महाराजेन",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-17",
+    "source_text": "शङ्करः (गिरिजा) ______ सह कैलासे वसति ।",
+    "cue": "गिरिजा",
+    "answer": "गिरिजया",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-18",
+    "source_text": "स्यूते (चित्रम्) _______ सह पुस्तकम् अपि अस्ति ।",
+    "cue": "चित्रम्",
+    "answer": "चित्रेण",
+    "case": 3,
+    "review_status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "FINAL4-19",
+    "source_text": "लक्ष्मणः (रामः) _______ विना न कुत्रापि गच्छति ।",
+    "cue": "रामः",
+    "answer": "रामम्",
+    "case": 2,
+    "review_status": "draft",
+    "notes": "विना also permits तृतीया or पञ्चमी; this is one intended answer."
+  },
+  {
+    "id": "FINAL4-20",
+    "source_text": "बालाः (कन्दुकः) _________ विना अपि क्रीडितुं शक्नुवन्ति ।",
+    "cue": "कन्दुकः",
+    "answer": "कन्दुकम्",
+    "case": 2,
+    "review_status": "draft",
+    "notes": "विना also permits तृतीया or पञ्चमी; this is one intended answer."
+  },
+  {
+    "id": "FINAL4-21",
+    "source_text": "अद्य बालकः (मित्रम्) ______ विना एव विद्यालयं गतवान् ।",
+    "cue": "मित्रम्",
+    "answer": "मित्रम्",
+    "case": 2,
+    "review_status": "draft",
+    "notes": "विना also permits तृतीया or पञ्चमी; this is one intended answer."
+  },
+  {
+    "id": "FINAL4-22",
+    "source_text": "सः (घृतम्) _______ विना भोजनं कर्तुं न इच्छति ।",
+    "cue": "घृतम्",
+    "answer": "घृतम्",
+    "case": 2,
+    "review_status": "draft",
+    "notes": "विना also permits तृतीया or पञ्चमी; this is one intended answer."
+  }
+]

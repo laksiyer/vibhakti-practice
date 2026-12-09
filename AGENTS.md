@@ -3,6 +3,10 @@
 Read `EDITORIAL_GUIDE.md` before editing lessons, exercises or interface copy. Its Sanskrit, pedagogy and visual rules apply to every page, including games, generated questions and feedback.
 
 ## Scope and workflow
+
+- In beginner stories and exercises, avoid consonant-ending nominal stems until taught. A familiar proper name such as सुदामा may appear in its nominative form; use a familiar pronoun or noun for its other cases rather than testing सुदामन्. Do not substitute incorrect declensions.
+- In direct address, use the vocative form without हे by default (e.g. “महोदय! अत्र उपविशतु।”); हे is grammatical but not needed in our beginner examples.
+- Check gender agreement, including अनेके कपोताः, अनेकाः लताः and अनेकानि फलानि.
 - This is a static GitHub Pages site for Sanskrit learners, particularly Samskrita Bharati Level 1 students. Keep it lightweight and usable on phones and offline from `index.html`; do not introduce a backend, accounts, a framework or external paid services without explicit approval.
 - Preserve existing question IDs, browser progress key, game behavior and URLs (`index.html`, `basics.html`, `slot.html`). Do not replace unrelated features. Before changing files, inspect the current repository and `git status`; never discard the owner's edits.
 - Use `data/build_bank.py` and `data/build_basics.py` as the editable content sources. Regenerate JSON and JS together. Treat teacher review and approved corrections as authoritative. Never mark generated Sanskrit as teacher-approved without the teacher's explicit approval. Preserve review decisions separately with revision hashes.
@@ -19,3 +23,7 @@ Read `EDITORIAL_GUIDE.md` before editing lessons, exercises or interface copy. I
 ## Classroom pages and worksheets (v0.5)
 - Keep `index.html` as revision hub. Retain separate case URLs and `mixed.html`. After editing the shared HTML shell, run `python make_pages.py`. Keep concept filters and mixed-case subsets aligned with the bank. Extend the case maps and page-generation script when new cases are approved.
 - Keep `worksheet.html`/`worksheet.js`/`worksheet.css` using the same original bank, with no repeated IDs or prompts within a sheet. Respect selected number, gender, stem, concept and difficulty, and mixed eligibility. Warn when fewer questions exist. Never change the question set when printing the answer key. Keep answer key separate or optional, paper styles monochrome, and test US Letter/A4 page counts. Use browser print rather than relying on an external service.
+
+## Stories (v0.6)
+- Keep `stories.html` and its navigation available. Author original short Sanskrit retellings in `data/build_stories.py`; regenerate `data/stories.json` and `data/stories.js` together. Each target has a stable ID, grammatical case, given form, answer and stem ending. Never hard-code the currently taught case list in the story engine. To introduce a new case, change its availability in CASES and rebuild; all other case targets remain readable. The teacher preview is optional, not a new lesson release.
+- Retain exact target/answer alignment, answer checking, reading mode, the worksheet/key pair, and simple original illustrations. Test filters, zero eligible targets, mobile, and both print modes. Do not publish private source scans or copy modern adaptations.

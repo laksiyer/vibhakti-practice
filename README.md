@@ -1,6 +1,12 @@
-# सम्बोधनम् and core verbs
+# Additional Level 1 teaching corpus
 
-- 30 transcribed सम्बोधनप्रथमा examples, printed pp. 81–82, with answers. First ten lines on p. 81 belong to the previous सप्तमी section and are excluded.
-- 40 original draft practice items using familiar vocabulary; 27 introductory and 13 next-level. Case 8 is the internal vocative ID. Plural vocatives commonly match nominative plurals.
-- 41 core verb entries taken from the previously extracted L1 notes (pp. 48–49). No songs or unrelated sections. This is provisional until any separate teacher verb list is supplied. The present forms are the primary vocabulary; derived forms remain optional according to teaching stage.
-- Source and original examples are separate. Review Sanskrit before merging. No live website files changed. The existing website requires case-8 routing, filters, QC and lesson integration before importing these questions.
+Reference and draft practice content only; not a website patch.
+
+- tritiya_reference: 22 items from the four scanned pages (12 examples, 10 fill-in targets).
+- family_relationships: 20 printed entries, with selected editorial notes.
+- final_exam_case_targets: 22 blanks from section 4; 18 instrumental, 4 vina (accusative candidate, other cases possible).
+- midterm_foundation_targets: 20 gender/genitive targets.
+- midterm_open_prompts: nine free-response prompts.
+- original_tritiya_candidates: 24 new items (singular/plural, अ/आ/ई).
+
+All entries are drafts. No songs or shlokas extracted. The rest of the exam content, including stories, remains available in the original documents. Original candidates have not been merged into the website or independently validated.

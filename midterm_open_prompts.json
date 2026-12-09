@@ -1,0 +1,56 @@
+[
+  {
+    "id": "MIDOPEN-01",
+    "prompt": "भवान्/भवती प्रकोष्ठे किं किं पश्यति ?",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-02",
+    "prompt": "भवतः गृहे पूजा अस्ति । भवान् आपणतः किं किम् आनयति ?",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-03",
+    "prompt": "भवान् प्रवासार्थं गच्छति । तत्र किं किं नयति ?",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-04",
+    "prompt": "भवान् ग्रन्थालयं गच्छति । तत्र किं किं पठति ?",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-05",
+    "prompt": "बालकस्य परीक्षा अस्ति । सः किं किं पठति ?",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-06",
+    "prompt": "भवतः/भवत्याः मित्रं प्रवासार्थं भारतं गच्छति । सः कुत्र कुत्र गच्छति ?",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-07",
+    "prompt": "पुरतः, पृष्ठतः, वामतः, दक्षिणतः, उपरि, अधः, अन्तः, बहिः – इत्येतानि पदानि उपयुज्य वाक्यरचनां कुर्वन्तु ।",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-08",
+    "prompt": "भवान्/भवती विरामकाले दीर्घं प्रवासं करोति । कुतः कुत्र कुत्र गच्छति ?",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  },
+  {
+    "id": "MIDOPEN-09",
+    "prompt": "शीघ्रम्, मन्दम्, उच्चैः, शनैः, सम्यक्, समीचीनम्, उत्तमम्, सुन्दरम् – इत्येतानि पदानि उपयुज्य वाक्यरचनां कुर्वन्तु ।",
+    "answer_type": "open_response",
+    "review_status": "draft"
+  }
+]

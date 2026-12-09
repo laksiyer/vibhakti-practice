@@ -1,0 +1,21 @@
+id	term	definition	english_as_printed	notes	review_status
+REL-01	श्वशुरः	पत्युः पिता, पत्न्याः पिता वा	Father-in-law		draft
+REL-02	जामाता	पुत्र्याः पतिः	Daughter’s husband		draft
+REL-03	श्वश्रूः	पत्न्याः माता पत्युः माता वा	Mother-in-law		draft
+REL-04	पितामहः	पितुः पिता	Father’s father		draft
+REL-05	मातामहः	मातुः पिता	Mother’s father		draft
+REL-06	पौत्रः	पुत्रस्य पुत्रः	Son’s son		draft
+REL-07	दौहित्रः	पुत्र्याः पुत्रः	Daughter’s son		draft
+REL-08	पितामही	पितुः माता	Father’s mother		draft
+REL-09	मतामही	मातुः माता	Mother’s mother	Suggested spelling मातामही	draft
+REL-10	देवरः	पत्युः सहोदरः	Husband’s brother		draft
+REL-11	भ्रातृजाया	सहोदरस्य पत्नी	Brother’s wife		draft
+REL-12	याता	देवरस्य पत्नी	Husband’s brother’s wife		draft
+REL-13	आवुत्तः	भगिन्याः पतिः	Sister’s husband	Check spelling/variant before use.	draft
+REL-14	भागिनेयः	भगिन्याः पुत्रः	Daughter’s son	English gloss should be sister’s son (as Sanskrit definition says).	draft
+REL-15	श्यालः	पत्न्याः सहोदरः	Wife’s brother		draft
+REL-16	पितृव्यः	पितुः सहोदरः	Father’s brother		draft
+REL-17	मातुलः	मातुः सहोदरः	Mother’s brother		draft
+REL-18	विमाता	मातुः  सपत्नी	Step mother	Definition uses mother’s co-wife; stepmother gloss retained.	draft
+REL-19	ननान्दा	पत्युः भगिनी	Husband’s sister		draft
+REL-20	स्नुषा	पुत्रस्य पत्नी	Son’s wife		draft
