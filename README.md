@@ -1,6 +1,13 @@
 # विभक्ति-अभ्यासः
 
-Version 0.4 — an original Sanskrit sentence practice site for classroom use.
+Version 0.5 — an original Sanskrit sentence practice site for classroom use.
+
+## Version 0.5 — classroom pages and paper practice
+
+- `index.html`: revision hub with links to focused lessons and practice. `dvitiya.html`, `shashthi.html`, `saptami.html`, `mixed.html`: teacher-friendly pages that share the existing bank and browser history; each has its own URL, lesson, forms and practice. The mixed page permits selecting a subset of the three taught cases. New concept filters allow focusing on one usage, such as कर्मपदम्, गमनम्, सम्बन्धः, स्थानम् or कालः. Use `python make_pages.py` after editing `index.html` to regenerate the four case shells.
+- `worksheet.html`: choose one or more cases, concept, final vowel level, gender, number, difficulty and 10–50 questions. It samples without duplicates from the existing original nominal bank, balances cases and numbers when possible, and uses only mixed-eligible items when more than one case is chosen. If filters yield too few items, it warns and generates the available number. No new question data added.
+- Worksheet print buttons use native browser Print / Save as PDF; choose US Letter or A4, and disable browser headers and footers. Print the student sheet, matching answer key, or both. The set identifier on both pages is derived from ordered question IDs. The selected questions do not change when printing the answer key. Up to 25 items per worksheet section; very long items or browser settings may require an extra printed page. No server, external PDF library, accounts or data upload.
+- Each page shares the traditional paper-and-ink theme; printed pages are monochrome. The teacher may review draft Sanskrit before distribution. Existing 206 question IDs and progress key remain unchanged.
 
 ## Version 0.4 — paper and ink
 

@@ -15,3 +15,7 @@ Read `EDITORIAL_GUIDE.md` before editing lessons, exercises or interface copy. I
 1. Run `python data/build_basics.py`, then `python data/qc.py` when changing data; the QC script rebuilds the main bank. Review changes in the generated TSVs. `python data/qc.py --release` is the explicit teacher-approval gate, not a substitute for linguistic review.
 2. Check JS syntax and test actual browser behavior: home, basics, lessons, main modes, mixed filter, hint/reveal/retry, progress and slot game; test phone width and keyboard interaction. State what was not tested.
 3. Preserve data IDs and avoid changes to scoring semantics without explicit approval. Update README/QC with changes and limitations. Do not push or deploy without the user's request.
+
+## Classroom pages and worksheets (v0.5)
+- Keep `index.html` as revision hub. Retain separate case URLs and `mixed.html`. After editing the shared HTML shell, run `python make_pages.py`. Keep concept filters and mixed-case subsets aligned with the bank. Extend the case maps and page-generation script when new cases are approved.
+- Keep `worksheet.html`/`worksheet.js`/`worksheet.css` using the same original bank, with no repeated IDs or prompts within a sheet. Respect selected number, gender, stem, concept and difficulty, and mixed eligibility. Warn when fewer questions exist. Never change the question set when printing the answer key. Keep answer key separate or optional, paper styles monochrome, and test US Letter/A4 page counts. Use browser print rather than relying on an external service.

@@ -47,3 +47,6 @@ Use clear Devanagari typography, strong title hierarchy, numbered chapters, thin
 
 ## 6. Release discipline
 The teacher controls readings, content scope and release. Make a local preview first, run tests, explain unresolved linguistic or technical issues, and provide a reversible update. Do not claim publication, full review or successful tests without evidence.
+
+## 7. Teacher navigation and paper practice
+The home page is a revision hub. Give each taught case a dedicated lesson and practice page, plus a mixed page. Let the teacher restrict practice to the concept taught that day. Paper exercises should use short, simple instructions, generous writing space, black text on white paper, no answer clues in the student sheet, and a separately printable matching answer key. Default to 25 questions, singular/plural mixed, अ/आ/ई; offer 10–50 and optional narrower filters. Select without replacement and prefer diversity of gender, number, and stem where the bank supports it. Keep mixed-case items unambiguous; respect the mixed eligibility flags and teacher review.
